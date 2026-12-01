@@ -35,7 +35,6 @@ class SettingsFragment :
     private var showAlertSoon = true
     private var showAlertOverdue = true
     private var isChatModeEnabled = true
-    private var isDesktopMode = false
 
     private val speedViews: MutableMap<Int, TextView> = mutableMapOf()
     private val filterViews: MutableMap<Int, TextView> = mutableMapOf()
@@ -67,25 +66,13 @@ class SettingsFragment :
         setupNotificationListeners()
         setupChatModeSelection()
         setupChatModeListeners()
-        setupDesktopModeSelection()
-        setupDesktopModeListeners()
         setupSaveCancelListeners()
 
         binding.include1.appLogo.setOnClickListener {
-            if(!SharedPreferencesManager.desktopMode){
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    SettingsFragmentDirections.actionSettingsFragmentToDashboardFragment()
-                )
-            }
-            else{
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    SettingsFragmentDirections.actionSettingsFragmentToCompactDashboardFragment()
-                )
-            }
+            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                SettingsFragmentDirections.actionSettingsFragmentToDashboardFragment()
+            )
         }
-
-        binding.containerDesktopLayout.visibility = if
-                    (resources.configuration.smallestScreenWidthDp >= 600) View.VISIBLE else View.GONE
     }
 
     private fun setupHeaderButtons() {
@@ -100,16 +87,9 @@ class SettingsFragment :
                     isTablet = resources.configuration.smallestScreenWidthDp >= 600,
                     text = requireContext().getString(R.string.dashboard),
                     onClick = {
-                        if(!SharedPreferencesManager.desktopMode){
-                            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                                SettingsFragmentDirections.actionSettingsFragmentToDashboardFragment()
-                            )
-                        }
-                        else{
-                            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                                SettingsFragmentDirections.actionSettingsFragmentToCompactDashboardFragment()
-                            )
-                        }
+                        safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                            SettingsFragmentDirections.actionSettingsFragmentToDashboardFragment()
+                        )
                     }
                 ),
                 HeaderButtonConfig(
@@ -172,7 +152,6 @@ class SettingsFragment :
             containerStatsPeriod.setBackgroundResource(R.drawable.bg_card_settings)
             containerNotifications.setBackgroundResource(R.drawable.bg_card_settings)
             containerChatMode.setBackgroundResource(R.drawable.bg_card_settings)
-            containerDesktopLayout.setBackgroundResource(R.drawable.bg_card_settings)
         }
     }
 
@@ -421,9 +400,9 @@ class SettingsFragment :
     }
 
     private fun updateNotificationSelection() {
-        updateNotificationView(binding.inputTodayAlert, showAlertToday)
-        updateNotificationView(binding.inputDueSoonAlert, showAlertSoon)
-        updateNotificationView(binding.inputOverdueAlert, showAlertOverdue)
+        binding.inputTodayAlert.let { updateNotificationView(it, showAlertToday) }
+        binding.inputDueSoonAlert.let { updateNotificationView(it, showAlertSoon) }
+        binding.inputOverdueAlert.let { updateNotificationView(it, showAlertOverdue) }
     }
 
     private fun updateNotificationView(view: TextView, selected: Boolean) {
@@ -455,30 +434,9 @@ class SettingsFragment :
         }
     }
 
-    private fun setupDesktopModeSelection() {
-        isDesktopMode = SharedPreferencesManager.desktopMode
-        updateDesktopModeSelection()
-    }
-
-    private fun setupDesktopModeListeners() {
-        binding.inputDesktopEnabled.setOnClickListener {
-            isDesktopMode = true
-            updateDesktopModeSelection()
-        }
-        binding.inputDesktopDisabled.setOnClickListener {
-            isDesktopMode = false
-            updateDesktopModeSelection()
-        }
-    }
-
     private fun updateChatModeSelection() {
-        updateNotificationView(binding.inputEnableChat, isChatModeEnabled)
-        updateNotificationView(binding.inputDisableChat, !isChatModeEnabled)
-    }
-
-    private fun updateDesktopModeSelection() {
-        updateNotificationView(binding.inputDesktopEnabled, isDesktopMode)
-        updateNotificationView(binding.inputDesktopDisabled, !isDesktopMode)
+        binding.inputEnableChat.let { updateNotificationView(it, isChatModeEnabled) }
+        binding.inputDisableChat.let { updateNotificationView(it, !isChatModeEnabled) }
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
@@ -494,7 +452,6 @@ class SettingsFragment :
             SharedPreferencesManager.showAlertSoon = showAlertSoon
             SharedPreferencesManager.showAlertOverdue = showAlertOverdue
             SharedPreferencesManager.isChatModeEnabled = isChatModeEnabled
-            SharedPreferencesManager.desktopMode = isDesktopMode
             Toast.makeText(
                 requireContext(),
                 getString(R.string.option_correctly_updated),
@@ -518,14 +475,12 @@ class SettingsFragment :
             showAlertSoon = SharedPreferencesManager.showAlertSoon
             showAlertOverdue = SharedPreferencesManager.showAlertOverdue
             isChatModeEnabled = SharedPreferencesManager.isChatModeEnabled
-            isDesktopMode = SharedPreferencesManager.desktopMode
             updateDashboardSelection()
             updateSpeedTipsSelection()
             updateFilterAndSortSelection()
             updateStatPeriodSelection()
             updateNotificationSelection()
             updateChatModeSelection()
-            updateDesktopModeSelection()
         }
     }
 }

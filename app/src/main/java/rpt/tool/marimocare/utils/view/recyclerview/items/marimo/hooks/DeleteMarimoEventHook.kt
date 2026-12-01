@@ -1,4 +1,4 @@
-package rpt.tool.marimocare.utils.view.recyclerview.items.marimo.compact.hooks
+package rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks
 
 import android.content.Context
 import android.os.Build
@@ -22,13 +22,13 @@ import rpt.tool.marimocare.utils.AlertDataUtils
 import rpt.tool.marimocare.utils.managers.AchievementManager
 import rpt.tool.marimocare.utils.managers.RepositoryManager
 import rpt.tool.marimocare.utils.view.getFastAdapterItemViewBinding
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.compact.MarimoCompactItem
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.MarimoItem
 
 class DeleteMarimoEventHook(
     private val lifecycleOwner: LifecycleOwner,
     private val context: Context,
     private val onDelete: () -> Unit
-) : ClickEventHook<MarimoCompactItem>() {
+) : ClickEventHook<MarimoItem>() {
 
     override fun onBind(viewHolder: RecyclerView.ViewHolder): View? {
         val binding = viewHolder.getFastAdapterItemViewBinding<ItemMarimoBinding>()
@@ -39,16 +39,16 @@ class DeleteMarimoEventHook(
     override fun onClick(
         v: View,
         position: Int,
-        fastAdapter: FastAdapter<MarimoCompactItem>,
-        item: MarimoCompactItem,
+        fastAdapter: FastAdapter<MarimoItem>,
+        item: MarimoItem,
     ) {
         showDeleteMarimoDialog(item, fastAdapter, position)
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
     private fun showDeleteMarimoDialog(
-        item: MarimoCompactItem,
-        fastAdapter: FastAdapter<MarimoCompactItem>,
+        item: MarimoItem,
+        fastAdapter: FastAdapter<MarimoItem>,
         position: Int
     ) {
 
@@ -90,7 +90,7 @@ class DeleteMarimoEventHook(
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
-    private fun deleteMarimo(item: MarimoCompactItem, fastAdapter: FastAdapter<MarimoCompactItem>, position: Int) {
+    private fun deleteMarimo(item: MarimoItem, fastAdapter: FastAdapter<MarimoItem>, position: Int) {
         lifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
 
             val marimo = RepositoryManager.marimoRepository.getMarimo(item.marimo.code)

@@ -1,16 +1,14 @@
-package rpt.tool.marimocare.ui.dashboard.classic
+package rpt.tool.marimocare.ui.dashboard
 
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.app.AlertDialog
 import android.content.Intent
 import android.content.res.ColorStateList
-import android.graphics.Rect
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.MediaStore
-import android.provider.Settings
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
@@ -35,9 +33,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.hooks.ChangeWaterEventHook
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.hooks.EditMarimoEventHook
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.hooks.SelectMarimoEventHook
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks.ChangeWaterEventHook
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks.EditMarimoEventHook
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks.SelectMarimoEventHook
 import rpt.tool.marimocare.R
 import rpt.tool.marimocare.databinding.FragmentDashboardBinding
 import rpt.tool.marimocare.utils.AlertDataUtils
@@ -47,19 +45,15 @@ import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
 import rpt.tool.marimocare.utils.view.adapters.CustomSpinnerAdapter
 import rpt.tool.marimocare.utils.view.gone
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.MarimoItem
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.MarimoItem
 import rpt.tool.marimocare.utils.view.viewpager.tips.TipsPagerAdapter
 import rpt.tool.marimocare.utils.view.visible
 import kotlin.getValue
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import androidx.viewpager2.widget.ViewPager2
-import com.google.android.material.textfield.TextInputEditText
 import com.skydoves.balloon.BalloonAlign
-import com.skydoves.balloon.BalloonAnimation
 import com.skydoves.balloon.balloon
-import com.skydoves.balloon.createBalloon
 import rpt.com.base.BaseFragment
 import rpt.tool.marimocare.utils.AppUtils
 import rpt.tool.marimocare.utils.balloon.achievement.AchievementBalloonFactory
@@ -69,7 +63,6 @@ import rpt.tool.marimocare.utils.balloon.feedback.FeedbackBalloonFactory
 import rpt.tool.marimocare.utils.balloon.waterchange.DialogChangeWaterBalloonFactory
 import rpt.tool.marimocare.utils.balloon.settings.SettingsBalloonFactory
 import rpt.tool.marimocare.utils.balloon.bulkselection.BulkSelectionBalloonFactory
-import rpt.tool.marimocare.utils.balloon.settings.DesktopModeSettingsBalloonFactory
 import rpt.tool.marimocare.utils.balloon.waterchange.WaterChangeInfoBalloonFactory
 import rpt.tool.marimocare.utils.data.appmodels.Marimo
 import rpt.tool.marimocare.utils.data.appmodels.MarimoToFix
@@ -84,13 +77,12 @@ import rpt.tool.marimocare.utils.view.adapters.MarimoToFixAdapter
 import rpt.tool.marimocare.utils.view.adapters.MarimoUpdateAdapter
 import rpt.tool.marimocare.utils.view.copyUriToInternalFile
 import rpt.tool.marimocare.utils.view.enable
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.hooks.DeleteMarimoEventHook
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks.DeleteMarimoEventHook
 import java.io.File
 import kotlin.time.Duration.Companion.milliseconds
-import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic.hooks.ShowMarimoDetailsEventHook
+import rpt.tool.marimocare.utils.view.recyclerview.items.marimo.hooks.ShowMarimoDetailsEventHook
 import java.time.LocalDate
 import java.time.temporal.ChronoUnit
-import kotlin.math.abs
 
 class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
     FragmentDashboardBinding::inflate,true) {
@@ -108,7 +100,6 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
     private val feedBackBalloon by balloon<FeedbackBalloonFactory>()
     private val settingsBalloon by balloon<SettingsBalloonFactory>()
     private val bulkSelectionBalloon by balloon<BulkSelectionBalloonFactory>()
-    private val desktopModeSettings by balloon<DesktopModeSettingsBalloonFactory>()
     private var imagePath: String? = null
     private var tempImageUri: Uri? = null
     private var isBalloonShowing = false
@@ -130,13 +121,6 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        if(SharedPreferencesManager.desktopMode){
-            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                DashboardFragmentDirections
-                    .actionDashboardFragmentToCompactDashboardFragment())
-            return
-        }
-
         if (SharedPreferencesManager.resetAndRecalculateAchievement) {
             SharedPreferencesManager.resetAndRecalculateAchievement = false
             viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
@@ -152,12 +136,10 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
         binding.include1.btnDashboardHeader.enable(false)
         binding.include1.btnAddMarimoHeader.setOnClickListener { addNewMarimo() }
         binding.include1.btnOpenSettings.setOnClickListener {
-            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                DashboardFragmentDirections.
+            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(DashboardFragmentDirections.
             actionDashboardFragmentToSettingsFragment()) }
         binding.include1.btnOpenStats.setOnClickListener {
-            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                DashboardFragmentDirections
+            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(DashboardFragmentDirections
                 .actionDashboardFragmentToStatsFragment()) }
         setupHeaderButtons()
 
@@ -216,7 +198,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                 binding.recyclerMarimos.gone()
                 binding.emptyListLabel.visible()
                 binding.totalMarimo.text = "0"
-                binding.totalMarimoAlternative?.text = "0"
+                binding.totalMarimoAlternative.text = "0"
                 binding.badgeAll.text = "0"
             } else {
                 binding.recyclerMarimos.visible()
@@ -229,7 +211,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
 
                 itemAdapter.set(items)
                 binding.totalMarimo.text = items.size.toString()
-                binding.totalMarimoAlternative?.text = items.size.toString()
+                binding.totalMarimoAlternative.text = items.size.toString()
                 fastAdapter.notifyAdapterDataSetChanged()
                 binding.badgeAll.text = items.size.toString()
             }
@@ -237,7 +219,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
 
         viewModel.overdueMarimo.observe(viewLifecycleOwner) { count ->
             binding.overdueMarimo.text = count.toString()
-            binding.overdueMarimoAlternative?.text = count.toString()
+            binding.overdueMarimoAlternative.text = count.toString()
             binding.badgeOverdue.text = count.toString()
         }
 
@@ -253,7 +235,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
 
         viewModel.dueSoonMarimo.observe(viewLifecycleOwner) { count ->
             binding.dueSoonMarimo.text = count.toString()
-            binding.dueSoonMarimoAlternative?.text = count.toString()
+            binding.dueSoonMarimoAlternative.text = count.toString()
             binding.badgeDueSoon.text = count.toString()
         }
 
@@ -318,8 +300,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
         val adapter = TipsPagerAdapter(tips)
         binding.tipsPager.adapter = adapter
         binding.tipsPager.setPageTransformer { page, position -> page.alpha = 1 -
-                abs(position)
-        }
+                kotlin.math.abs(position) }
         binding.dotsIndicator.attachTo(binding.tipsPager)
 
         binding.arrowLeft.setOnClickListener {
@@ -347,7 +328,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
 
         binding.gridStatus.visibility = if(!SharedPreferencesManager.coloredIsSelected)
             View.VISIBLE else View.GONE
-        binding.gridStatusAlternative?.visibility = if(SharedPreferencesManager.coloredIsSelected)
+        binding.gridStatusAlternative.visibility = if(SharedPreferencesManager.coloredIsSelected)
             View.VISIBLE else View.GONE
 
         setupSpinner(sorting, SharedPreferencesManager.marimoSorting)
@@ -358,7 +339,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
             openWaterChangeDialog()
         }
 
-        if(SharedPreferencesManager.fixWaterChanges && marimoToFix.isNotEmpty()){
+        if(SharedPreferencesManager.fixWaterChanges && marimoToFix.count() > 0){
             openFixWaterChangeDialog()
             SharedPreferencesManager.fixWaterChanges = false
         }
@@ -385,8 +366,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                         .setMessage(getString(R.string.
                         missed_connection))
                         .setPositiveButton(getString(R.string.open_settings)) { _, _ ->
-                            startActivity(Intent(
-                                Settings
+                            startActivity(Intent(android.provider.Settings
                                 .ACTION_WIFI_SETTINGS))
                         }
                         .setNegativeButton(getString(R.string.cancel), null)
@@ -423,7 +403,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
         }
 
         alertPagerAdapter = AlertPagerAdapter()
-        val alertPager = view.findViewById<ViewPager2>(R.id.alertViewPager)
+        val alertPager = view.findViewById<androidx.viewpager2.widget.ViewPager2>(R.id.alertViewPager)
         val alertArrowLeft = view.findViewById<View>(R.id.alertArrowLeft)
         val alertArrowRight = view.findViewById<View>(R.id.alertArrowRight)
 
@@ -570,8 +550,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
     }
 
     private fun addNewMarimo() {
-        safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-            DashboardFragmentDirections.
+        safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(DashboardFragmentDirections.
         actionDashboardFragmentToAddOrEditFragment()
         )
     }
@@ -720,7 +699,6 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                     AlertDataUtils.recalc(requireContext())
                 }
             }
-            if (view == null || !isAdded) return@launch
 
             val userPrefOverdue = SharedPreferencesManager.showAlertOverdue
             val userPrefSoon = SharedPreferencesManager.showAlertSoon
@@ -1393,13 +1371,13 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                 button.text = ""
                 button.iconPadding = 0
 
-                val tooltip = createBalloon(requireContext()) {
+                val tooltip = com.skydoves.balloon.createBalloon(requireContext()) {
                     setText(label)
                     setTextColorResource(android.R.color.white)
                     setBackgroundColorResource(R.color.marimo_dark)
                     setPadding(8)
                     setCornerRadius(8f)
-                    setBalloonAnimation(BalloonAnimation.FADE)
+                    setBalloonAnimation(com.skydoves.balloon.BalloonAnimation.FADE)
                     setAutoDismissDuration(2000L)
                     build()
                 }
@@ -1488,7 +1466,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                         checkAndShowBalloons()
                     }
                     binding.scrollView.post {
-                        binding.btnSelect.requestRectangleOnScreen(Rect(0, 0, binding.btnSelect.width, binding.btnSelect.height))
+                        binding.btnSelect.requestRectangleOnScreen(android.graphics.Rect(0, 0, binding.btnSelect.width, binding.btnSelect.height))
                         binding.root.postDelayed({
                             if (isAdded) {
                                 bulkSelectionBalloon.showAlign(
@@ -1499,20 +1477,6 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                             }
                         }, 100)
                     }
-                }
-                (SharedPreferencesManager.showCompactSettingsBalloon && resources.configuration.smallestScreenWidthDp >= 600)  ->{
-                    isBalloonShowing = true
-                    SharedPreferencesManager.showCompactSettingsBalloon = false
-                    desktopModeSettings.setOnBalloonDismissListener {
-                        isBalloonShowing = false
-                        checkAndShowBalloons()
-                    }
-                    binding.root.postDelayed({
-                        desktopModeSettings.showAlign(
-                            align = BalloonAlign.BOTTOM,
-                            mainAnchor = binding.include1.btnOpenSettings
-                        )
-                    }, 100)
                 }
             }
         }
@@ -1525,7 +1489,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
 
         val view = layoutInflater.inflate(R.layout.dialog_add_note_selection, null)
         val tvTitle = view.findViewById<TextView>(R.id.tvDialogTitle)
-        val etNote = view.findViewById<TextInputEditText>(R.id.etNoteInput)
+        val etNote = view.findViewById<com.google.android.material.textfield.TextInputEditText>(R.id.etNoteInput)
         val btnCancel = view.findViewById<Button>(R.id.btnCancel)
         val btnAdd = view.findViewById<Button>(R.id.btnAddNoteToAll)
         val btnClose = view.findViewById<ImageView>(R.id.btnCloseDialog)

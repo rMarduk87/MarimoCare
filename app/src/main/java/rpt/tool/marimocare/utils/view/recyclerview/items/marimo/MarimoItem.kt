@@ -1,18 +1,20 @@
-package rpt.tool.marimocare.utils.view.recyclerview.items.marimo.classic
+package rpt.tool.marimocare.utils.view.recyclerview.items.marimo
 
 import android.annotation.SuppressLint
+import android.graphics.PorterDuff
 import android.os.Build
+import android.view.View
 import android.widget.ImageView
 import androidx.annotation.RequiresApi
 import androidx.core.content.ContextCompat
+import androidx.core.graphics.toColorInt
 import com.bumptech.glide.Glide
 import rpt.tool.marimocare.R
 import rpt.tool.marimocare.databinding.ItemMarimoBinding
 import rpt.tool.marimocare.utils.data.appmodels.Marimo
-import rpt.tool.marimocare.utils.data.enums.MarimoStatus
 import rpt.tool.marimocare.utils.view.recyclerview.BaseRecyclerViewBindingItem
+import rpt.tool.marimocare.utils.data.enums.MarimoStatus
 import java.io.File
-import kotlin.math.roundToInt
 
 class MarimoItem(var marimo: Marimo) :
     BaseRecyclerViewBindingItem<ItemMarimoBinding>(ItemMarimoBinding::inflate) {
@@ -45,10 +47,8 @@ class MarimoItem(var marimo: Marimo) :
         val status = MarimoStatus.from(daysLeft)
 
         binding.txtName.text = marimo.name
-        binding.txtFrequency.text = res.getString(
-            R.string.changes_every_days,
-            marimo.changeFrequencyDays
-        )
+        binding.txtFrequency.text = res.getString(R.string.changes_every_days,
+            marimo.changeFrequencyDays)
         binding.txtLastChange.text = marimo.lastChanged
         binding.txtNextChange.text = marimo.nextChange
         binding.txtNotes.text = marimo.notes ?: res.getString(R.string.no_notes)
@@ -60,7 +60,8 @@ class MarimoItem(var marimo: Marimo) :
         binding.layoutText.setBackgroundResource(status.daysLeftBackground)
         binding.cardMarimo.setBackgroundResource(status.cardBackground)
 
-        setImageForIcon(binding.imgMarimoIcon, status)
+        setImageForIcon(binding.imgMarimoIcon,status)
+
 
         binding.btnWaterChanged.setBackgroundResource(status.buttonChangeBg)
         binding.btnEdit.setBackgroundResource(status.buttonEditBg)
@@ -70,15 +71,17 @@ class MarimoItem(var marimo: Marimo) :
         binding.cardNotes.setBackgroundResource(status.notesCardBg)
         binding.cardDate.setBackgroundResource(status.cardDateBg)
 
+        binding.checkboxSelection.visibility = if (isSelectionMode) View.VISIBLE else View.GONE
+        binding.checkboxSelection.isChecked = isItemSelected
+
         if (isItemSelected) {
-            val selectedStrokeWidthPx = (3f * res.displayMetrics.density).roundToInt()
-            binding.cardMarimo.strokeWidth = selectedStrokeWidthPx
-            binding.cardMarimo.strokeColor = ContextCompat.getColor(context, status.color)
+            binding.cardMarimo.strokeWidth = 4
+            binding.cardMarimo.strokeColor =
+                ContextCompat.getColor(binding.root.context, R.color.marimo_item_green)
         } else {
             binding.cardMarimo.strokeWidth = 0
         }
     }
-
     @RequiresApi(Build.VERSION_CODES.O)
     fun update(newMarimo: Marimo) {
         this.marimo = newMarimo
@@ -86,6 +89,7 @@ class MarimoItem(var marimo: Marimo) :
     }
 
     fun setImageForIcon(imgMarimoIcon: ImageView, status: MarimoStatus) {
+
         val context = imgMarimoIcon.context
 
         imgMarimoIcon.setImageDrawable(null)
@@ -99,6 +103,7 @@ class MarimoItem(var marimo: Marimo) :
             val file = File(photoPath)
 
             if (file.exists() && file.length() > 0) {
+
                 Glide.with(imgMarimoIcon)
                     .load(file)
                     .centerCrop()

@@ -162,18 +162,10 @@ class AddOrEditMarimoFragment :
         }
 
         binding.include1.appLogo.setOnClickListener {
-            if(!SharedPreferencesManager.desktopMode){
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    AddOrEditMarimoFragmentDirections
-                        .actionAddOrEditFragmentToDashboardFragment()
-                )
-            }
-            else{
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    AddOrEditMarimoFragmentDirections
-                        .actionAddOrEditFragmentToCompactDashboardFragment()
-                )
-            }
+            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                AddOrEditMarimoFragmentDirections.Companion
+                    .actionAddOrEditFragmentToDashboardFragment()
+            )
         }
     }
 
@@ -218,18 +210,10 @@ class AddOrEditMarimoFragment :
                     isTablet = resources.configuration.smallestScreenWidthDp >= 600,
                     text = requireContext().getString(R.string.dashboard),
                     onClick = {
-                        if(!SharedPreferencesManager.desktopMode){
-                            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                                AddOrEditMarimoFragmentDirections.Companion
-                                    .actionAddOrEditFragmentToDashboardFragment()
-                            )
-                        }
-                        else{
-                            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                                AddOrEditMarimoFragmentDirections.Companion
-                                    .actionAddOrEditFragmentToCompactDashboardFragment()
-                            )
-                        }
+                        safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                            AddOrEditMarimoFragmentDirections.Companion
+                                .actionAddOrEditFragmentToDashboardFragment()
+                        )
                     }
                 ),
                 HeaderButtonConfig(
