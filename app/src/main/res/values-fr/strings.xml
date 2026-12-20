@@ -847,4 +847,21 @@
     <string name="next_change_in">Prochain changement dans</string>
     <string name="error">Erreur</string>
     <string name="day_format">j</string>
+    <string name="recovery_channel_name">Rappels doux de reprise</string>
+    <string name="recovery_channel_description">Des rappels occasionnels et discrets lorsqu\'un changement d\'eau est en retard depuis longtemps</string>
+    <string name="recovery_title_gentle">Cela fait un moment</string>
+    <string name="recovery_message_gentle_one">Cela fait un moment : %1$s apprécierait un peu d\'eau fraîche dès que vous aurez un instant.</string>
+    <string name="recovery_message_gentle_many">Cela fait un moment : ces marimos apprécieraient un peu d\'eau fraîche dès que vous aurez un instant :\n%1$s</string>
+    <string name="recovery_title_checkin">Petit rappel amical</string>
+    <string name="recovery_message_checkin_one">Juste un petit rappel : %1$s n\'a pas eu d\'eau fraîche depuis quelques mois. Ouvrez l\'app quand vous êtes prêt.</string>
+    <string name="recovery_message_checkin_many">Juste un petit rappel : ces marimos n\'ont pas eu d\'eau fraîche depuis quelques mois :\n%1$s</string>
+    <string name="recovery_title_final">Nous mettons les rappels en pause</string>
+    <string name="recovery_message_final_one">Cela fait plusieurs mois que %1$s n\'a pas eu d\'eau fraîche. Nous mettrons les rappels en pause après ce message.</string>
+    <string name="recovery_message_final_many">Cela fait plusieurs mois que ces marimos n\'ont pas eu d\'eau fraîche. Nous mettrons les rappels en pause après ce message :\n%1$s</string>
+    <string name="widget_description">Affichez rapidement le nombre de vos Marimos et l\'état de leurs changements d\'eau</string>
+    <string name="widget_status_all_good">Tout est à jour</string>
+    <string name="widget_status_empty">Aucun marimo</string>
+    <string name="widget_status_overdue">%1$d en retard</string>
+    <string name="widget_status_due_today">%1$d aujourd\'hui</string>
+    <string name="widget_status_due_soon">%1$d bientôt</string>
 </resources>

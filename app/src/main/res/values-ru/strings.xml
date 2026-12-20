@@ -847,4 +847,21 @@
     <string name="next_change_in">Следующая смена через</string>
     <string name="error">Ошибка</string>
     <string name="day_format">д</string>
+    <string name="recovery_channel_name">Мягкие напоминания</string>
+    <string name="recovery_channel_description">Редкие деликатные напоминания, если смена воды давно просрочена</string>
+    <string name="recovery_title_gentle">Прошло немало времени</string>
+    <string name="recovery_message_gentle_one">Прошло немало времени — возможно, %1$s порадуется свежей воде, когда у вас будет минутка.</string>
+    <string name="recovery_message_gentle_many">Прошло немало времени — возможно, эти маримо порадуются свежей воде, когда у вас будет минутка:\n%1$s</string>
+    <string name="recovery_title_checkin">Ненавязчивое напоминание</string>
+    <string name="recovery_message_checkin_one">Просто дружеское напоминание: у %1$s не меняли воду уже пару месяцев. Откройте приложение, когда будете готовы.</string>
+    <string name="recovery_message_checkin_many">Просто дружеское напоминание: у этих маримо не меняли воду уже пару месяцев:\n%1$s</string>
+    <string name="recovery_title_final">Мы пока приостановим напоминания</string>
+    <string name="recovery_message_final_one">Прошло несколько месяцев с последней смены воды для %1$s. После этого сообщения мы поставим напоминания на паузу — отметьте смену, когда вернётесь.</string>
+    <string name="recovery_message_final_many">Прошло несколько месяцев с последней смены воды для этих маримо. После этого сообщения мы поставим напоминания на паузу:\n%1$s</string>
+    <string name="widget_description">Быстрый просмотр количества маримо и статуса смены воды</string>
+    <string name="widget_status_all_good">Всё актуально</string>
+    <string name="widget_status_empty">Маримо пока нет</string>
+    <string name="widget_status_overdue">%1$d просрочено</string>
+    <string name="widget_status_due_today">%1$d сегодня</string>
+    <string name="widget_status_due_soon">%1$d скоро</string>
 </resources>

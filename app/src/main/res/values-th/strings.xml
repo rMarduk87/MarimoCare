@@ -850,4 +850,21 @@
     <string name="next_change_in">เปลี่ยนครั้งต่อไปใน</string>
     <string name="error">ข้อผิดพลาด</string>
     <string name="day_format">ว</string>
+    <string name="recovery_channel_name">การแจ้งเตือนแบบนุ่มนวล</string>
+    <string name="recovery_channel_description">การแจ้งเตือนเบา ๆ เป็นครั้งคราวเมื่อเลยกำหนดเปลี่ยนน้ำมานานแล้ว</string>
+    <string name="recovery_title_gentle">ผ่านมานานพอสมควรแล้ว</string>
+    <string name="recovery_message_gentle_one">ผ่านมานานแล้ว — %1$s อาจดีใจที่ได้น้ำสะอาดเมื่อคุณมีเวลาว่างสักครู่</string>
+    <string name="recovery_message_gentle_many">ผ่านมานานแล้ว — มาริโมะเหล่านี้อาจดีใจที่ได้น้ำสะอาดเมื่อคุณมีเวลาว่างสักครู่:\n%1$s</string>
+    <string name="recovery_title_checkin">ทักทายเบา ๆ</string>
+    <string name="recovery_message_checkin_one">แจ้งเตือนอย่างเป็นมิตร: %1$s ไม่ได้เปลี่ยนน้ำมาประมาณสองเดือนแล้ว เปิดแอปเมื่อคุณพร้อมได้เลย</string>
+    <string name="recovery_message_checkin_many">แจ้งเตือนอย่างเป็นมิตร: มาริโมะเหล่านี้ไม่ได้เปลี่ยนน้ำมาประมาณสองเดือนแล้ว:\n%1$s</string>
+    <string name="recovery_title_final">เราจะหยุดการแจ้งเตือนไว้ชั่วคราว</string>
+    <string name="recovery_message_final_one">ผ่านมาหลายเดือนแล้วตั้งแต่เปลี่ยนน้ำให้ %1$s ครั้งล่าสุด หลังจากข้อความนี้เราจะหยุดแจ้งเตือนไว้ชั่วคราว</string>
+    <string name="recovery_message_final_many">ผ่านมาหลายเดือนแล้วตั้งแต่เปลี่ยนน้ำให้มาริโมะเหล่านี้ครั้งล่าสุด หลังจากข้อความนี้เราจะหยุดแจ้งเตือนไว้ชั่วคราว:\n%1$s</string>
+    <string name="widget_description">ดูจำนวนมาริโมะและสถานะการเปลี่ยนน้ำได้อย่างรวดเร็ว</string>
+    <string name="widget_status_all_good">ดูแลครบถ้วนแล้ว</string>
+    <string name="widget_status_empty">ยังไม่มีมาริโมะ</string>
+    <string name="widget_status_overdue">เลยกำหนด %1$d รายการ</string>
+    <string name="widget_status_due_today">ครบกำหนดวันนี้ %1$d</string>
+    <string name="widget_status_due_soon">ใกล้ครบกำหนด %1$d</string>
 </resources>

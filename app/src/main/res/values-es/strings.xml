@@ -850,4 +850,21 @@
     <string name="next_change_in">Próximo cambio en</string>
     <string name="error">Error</string>
     <string name="day_format">d</string>
+    <string name="recovery_channel_name">Recordatorios amables</string>
+    <string name="recovery_channel_description">Avisos ocasionales y amables cuando un cambio de agua lleva mucho tiempo pendiente</string>
+    <string name="recovery_title_gentle">Ha pasado un tiempo</string>
+    <string name="recovery_message_gentle_one">Ha pasado un tiempo: %1$s agradecería un poco de agua fresca cuando tengas un momento.</string>
+    <string name="recovery_message_gentle_many">Ha pasado un tiempo: estos marimos agradecerían un poco de agua fresca cuando tengas un momento:\n%1$s</string>
+    <string name="recovery_title_checkin">Recordatorio amistoso</string>
+    <string name="recovery_message_checkin_one">Solo un recordatorio amable: %1$s no ha tenido agua fresca en un par de meses. Abre la app cuando estés listo.</string>
+    <string name="recovery_message_checkin_many">Solo un recordatorio amable: estos marimos no han tenido agua fresca en un par de meses:\n%1$s</string>
+    <string name="recovery_title_final">Pausaremos los recordatorios por ahora</string>
+    <string name="recovery_message_final_one">Han pasado varios meses desde el último cambio de agua de %1$s. Pausaremos los recordatorios después de esto; registra un cambio cuando vuelvas.</string>
+    <string name="recovery_message_final_many">Han pasado varios meses desde el último cambio de agua de estos marimos. Pausaremos los recordatorios después de esto:\n%1$s</string>
+    <string name="widget_description">Consulta rápidamente el número de marimos y el estado de sus cambios de agua</string>
+    <string name="widget_status_all_good">Todo al día</string>
+    <string name="widget_status_empty">Aún no hay marimos</string>
+    <string name="widget_status_overdue">%1$d vencidos</string>
+    <string name="widget_status_due_today">%1$d para hoy</string>
+    <string name="widget_status_due_soon">%1$d próximos</string>
 </resources>

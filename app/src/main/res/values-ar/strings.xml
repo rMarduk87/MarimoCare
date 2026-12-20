@@ -846,4 +846,21 @@
     <string name="next_change_in">التغيير القادم خلال</string>
     <string name="error">خطأ</string>
     <string name="day_format">ي</string>
+    <string name="recovery_channel_name">تذكيرات لطيفة للاستئناف</string>
+    <string name="recovery_channel_description">تذكيرات لطيفة من حين لآخر عند تأخر تغيير الماء لفترة طويلة</string>
+    <string name="recovery_title_gentle">لقد مرّ وقت طويل</string>
+    <string name="recovery_message_gentle_one">لقد مرّ وقت طويل — قد يحتاج %1$s إلى بعض الماء العذب عندما يتاح لك وقت.</string>
+    <string name="recovery_message_gentle_many">لقد مرّ وقت طويل — قد تحتاج هذه الماريمو إلى بعض الماء العذب عندما يتاح لك وقت:\n%1$s</string>
+    <string name="recovery_title_checkin">تفقد لطيف</string>
+    <string name="recovery_message_checkin_one">مجرد تذكير ودي: لم يحصل %1$s على ماء عذب منذ شهرين تقريبًا. افتح التطبيق عندما تكون مستعدًا.</string>
+    <string name="recovery_message_checkin_many">مجرد تذكير ودي: لم تحصل هذه الماريمو على ماء عذب منذ شهرين تقريبًا:\n%1$s</string>
+    <string name="recovery_title_final">سنوقف التذكيرات مؤقتًا</string>
+    <string name="recovery_message_final_one">مرت بضعة أشهر منذ آخر تغيير ماء لـ %1$s. سنوقف التذكيرات بعد هذا التنبيه — سجّل تغيير الماء عندما تعود.</string>
+    <string name="recovery_message_final_many">مرت بضعة أشهر منذ آخر تغيير ماء لهذه الماريمو. سنوقف التذكيرات بعد هذا التنبيه:\n%1$s</string>
+    <string name="widget_description">عرض سريع لعدد الماريمو وحالة تغيير الماء</string>
+    <string name="widget_status_all_good">الكل محدّث</string>
+    <string name="widget_status_empty">لا توجد ماريمو بعد</string>
+    <string name="widget_status_overdue">%1$d متأخر</string>
+    <string name="widget_status_due_today">%1$d مستحق اليوم</string>
+    <string name="widget_status_due_soon">%1$d مستحق قريبًا</string>
 </resources>

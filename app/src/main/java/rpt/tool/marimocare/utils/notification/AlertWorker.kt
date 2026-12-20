@@ -11,6 +11,7 @@ import java.time.LocalDate
 import rpt.tool.marimocare.R
 import rpt.com.base.log.d
 import rpt.tool.marimocare.utils.managers.SharedPreferencesManager
+import rpt.tool.marimocare.utils.widget.MarimoWidgetProvider
 
 class AlertWorker(appContext: Context, params: WorkerParameters) :
     CoroutineWorker(appContext, params) {
@@ -46,6 +47,8 @@ class AlertWorker(appContext: Context, params: WorkerParameters) :
         SharedPreferencesManager.showAlertSoon = dueSoon.isNotEmpty()
 
         d("AlertWorker", "Overdue: $overdueNames | Soon: $soonNames")
+
+        MarimoWidgetProvider.requestUpdate(context)
 
         return androidx.work.ListenableWorker.Result.success()
     }

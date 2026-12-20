@@ -331,6 +331,7 @@ class AppUtils {
         const val SHOW_ALERT_TODAY : String = "showAlertToday"
         const val ALERT_TODAY : String = "alertToday"
         const val LAST_DAILY_NOTIFICATION_DATE : String = "last_daily_notification_date"
+        const val RECOVERY_NOTIFICATION_STATE : String = "recovery_notification_state"
         const val SHOW_NEW_SETTINGS_BALLOON : String = "show_new_settings_balloon"
         const val SHOW_ACHIEVEMENTS_DIALOG : String = "show_achievements_dialog"
         const val APP_LANGUAGE : String = "app_language"

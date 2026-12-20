@@ -852,4 +852,21 @@
     <string name="next_change_in">다음 교체까지:</string>
     <string name="error">오류</string>
     <string name="day_format">일</string>
+    <string name="recovery_channel_name">부드러운 안부 알림</string>
+    <string name="recovery_channel_description">물 교체가 오래 지연되었을 때 보내는 가벼운 알림</string>
+    <string name="recovery_title_gentle">오랜만이에요</string>
+    <string name="recovery_message_gentle_one">조금 시간이 지났어요. 여유 있을 때 %1$s에게 신선한 물을 챙겨 주세요.</string>
+    <string name="recovery_message_gentle_many">조금 시간이 지났어요. 여유 있을 때 다음 마리모들에게 신선한 물을 챙겨 주세요:\n%1$s</string>
+    <string name="recovery_title_checkin">가벼운 안부 알림</string>
+    <string name="recovery_message_checkin_one">가볍게 알려 드려요: %1$s의 물을 교체한 지 두 달 정도 지났어요. 준비되시면 앱을 열어 주세요.</string>
+    <string name="recovery_message_checkin_many">가볍게 알려 드려요: 다음 마리모들의 물을 교체한 지 두 달 정도 지났어요:\n%1$s</string>
+    <string name="recovery_title_final">알림을 잠시 쉬어갈게요</string>
+    <string name="recovery_message_final_one">%1$s의 마지막 물 교체 후 몇 달이 지났어요. 이 알림 이후에는 잠시 알림을 멈출게요. 돌아오셨을 때 기록해 주세요.</string>
+    <string name="recovery_message_final_many">다음 마리모들의 마지막 물 교체 후 몇 달이 지났어요. 이 알림 이후에는 잠시 알림을 멈출게요:\n%1$s</string>
+    <string name="widget_description">마리모 개수와 물 교체 상태를 한눈에 확인하세요</string>
+    <string name="widget_status_all_good">모두 최신 상태예요</string>
+    <string name="widget_status_empty">아직 마리모가 없어요</string>
+    <string name="widget_status_overdue">%1$d개 지연됨</string>
+    <string name="widget_status_due_today">%1$d개 오늘 예정</string>
+    <string name="widget_status_due_soon">%1$d개 곧 예정</string>
 </resources>

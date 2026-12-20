@@ -118,6 +118,10 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getString(AppUtils.LAST_DAILY_NOTIFICATION_DATE, "") ?: ""
         set(value) = sharedPreferences.edit { putString(AppUtils.LAST_DAILY_NOTIFICATION_DATE, value) }
 
+    var recoveryNotificationState: String
+        get() = sharedPreferences.getString(AppUtils.RECOVERY_NOTIFICATION_STATE, "") ?: ""
+        set(value) = sharedPreferences.edit { putString(AppUtils.RECOVERY_NOTIFICATION_STATE, value) }
+
     var showNewSettingsBalloon: Boolean
         get() = sharedPreferences.getBoolean(AppUtils.SHOW_NEW_SETTINGS_BALLOON, true)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.SHOW_NEW_SETTINGS_BALLOON, value) }
