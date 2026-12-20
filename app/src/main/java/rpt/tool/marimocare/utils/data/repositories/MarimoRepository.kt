@@ -163,7 +163,6 @@ class MarimoRepository(
 
     suspend fun getAllChanges(marimoCode: Int):List<MarimoChange> {
         return marimoDao.getAllChanges(marimoCode).map { it.map() }
-
     }
 
     suspend fun addMarimoHealthScore(id: Int, currentDate: String, health: Int) {
@@ -195,7 +194,6 @@ class MarimoRepository(
     suspend fun getAllHealth(marimoCode: Int): List<MarimoHealthScore> {
         return marimoDao.getAllHealth(marimoCode).map { it.map() }
     }
-
 
     val marimos: LiveData<List<Marimo>> =
         marimoDao.getMarimos().map { it.map { it.map() } }
@@ -298,10 +296,25 @@ class MarimoRepository(
             }
 
             if (achievementList.isNotEmpty()) {
-                marimoDao.insertAchievements(achievementList.map { it.toDBModel() })
+                val existingIds = marimoDao.getAchievementIds().toHashSet()
+                val newAchievements = achievementList
+                    .distinctBy { it.id }
+                    .filter { it.id !in existingIds }
+
+                if (newAchievements.isNotEmpty()) {
+                    marimoDao.insertAchievementsIgnore(newAchievements.map { it.toDBModel() })
+                }
             }
+
             if (detailList.isNotEmpty()) {
-                marimoDao.insertAchievementDetails(detailList.map { it.toDBModel() })
+                val existingDetailIds = marimoDao.getAchievementDetailIds().toHashSet()
+                val newDetails = detailList
+                    .distinctBy { it.id }
+                    .filter { it.id !in existingDetailIds }
+
+                if (newDetails.isNotEmpty()) {
+                    marimoDao.insertAchievementDetailsIgnore(newDetails.map { it.toDBModel() })
+                }
             }
         }
     }

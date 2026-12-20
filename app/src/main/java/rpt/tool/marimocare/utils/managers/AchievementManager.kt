@@ -20,6 +20,7 @@ import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.graphics.toColorInt
+import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -216,13 +217,14 @@ class AchievementManager {
                     "settings_explorer" -> if (userMeta["customized_settings"] == true) 1 else null
                     "stats_viewer" -> if (userMeta["visited_stats"] == true) 1 else null
 
-                    "halfway_there" -> minOf(totalEarnedCount, 25)
-                    "achievement_hunter" -> minOf(totalEarnedCount, 49)
+                    "halfway_there" -> minOf(totalEarnedCount, 27)
+                    "achievement_hunter" -> minOf(totalEarnedCount, 54)
 
                     "first_decoration"-> minOf(potDecorationCount, 1)
                     "decorator"-> minOf(marimosWithPot.size,3)
                     "interior_designer"-> minOf(potDecorationCount, 10)
 
+                    "welcome_back" -> if (userMeta["welcome_back"] == true) 1 else null
 
                     else -> null
                 }
@@ -373,6 +375,17 @@ class AchievementManager {
                     }
                 }
             }
+        }
+
+        suspend fun updateAchievement(
+            instance: MarimoCareApplication,
+            achievement: Int,
+            achievementDetail: Int
+        ) {
+            RepositoryManager.marimoRepository.addAchievementToTable(
+                instance, achievement,
+                achievementDetail
+            )
         }
     }
 }

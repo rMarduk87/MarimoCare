@@ -52,3 +52,4 @@ id,code,title,description,category,image,color,earned,acquired_date,order
 51,first_decoration,R.string.ach_tit_51,R.string.ach_desc_51,Meta,R.string.ach_51,#009688,False,,51
 52,decorator,R.string.ach_tit_52,R.string.ach_desc_52,Meta,R.string.ach_52,#EF9A9A,False,,52
 53,interior_designer,R.string.ach_tit_53,R.string.ach_desc_53,Meta,R.string.ach_53,#F59E0B,False,,53
+54,welcome_back,R.string.ach_tit_54,R.string.ach_desc_54,Water Changes,R.string.ach_54,#06b6d4,False,,54

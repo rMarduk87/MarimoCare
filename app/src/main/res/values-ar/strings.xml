@@ -410,6 +410,7 @@
     <string name="ach_desc_51">أضفت أول زينة لك إلى حوض الماريمو.</string>
     <string name="ach_desc_52">زيّنت 3 أحواض ماريمو مختلفة بالزينة.</string>
     <string name="ach_desc_53">أضفت 10 زينة أو أكثر عبر مجموعتك.</string>
+    <string name="ach_desc_54">تم تغيير الماء بعد تأخر الماريمو لأكثر من 150 يومًا.</string>
     <string name="ach_tit_1">أول ماريمو</string>
     <string name="ach_tit_2">ثنائي ديناميكي</string>
     <string name="ach_tit_3">ثلاثي</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">لمسة داخلية</string>
     <string name="ach_tit_52">مُزيّن</string>
     <string name="ach_tit_53">مصمم ديكور</string>
+    <string name="ach_tit_54">مرحبًا بعودتك</string>
     <string name="ach_type_marimo">ماريمو</string>
     <string name="ach_type_marimos">ماريمو</string>
     <string name="ach_type_waterchange">تغيير الماء</string>
@@ -542,6 +544,7 @@
     <string name="ach_des_51">أضف زينة واحدة على الأقل (حصاة، صخرة، كريستال، إلخ) إلى حوض أي ماريمو عبر نموذج الإضافة أو التعديل.</string>
     <string name="ach_des_52">أضف زينة واحدة على الأقل لـ 3 ماريمو مختلفة في مجموعتك.</string>
     <string name="ach_des_53">أضف الزينة إلى الماريمو الخاص بك حتى يصل العدد الإجمالي عبر مجموعتك بالكامل إلى 10.</string>
+    <string name="ach_des_54">اترك تغيير ماء الماريمو يتأخر لأكثر من 150 يومًا، ثم قم بتغيير مائه. يُفتح الإنجاز فور تسجيل تغيير الماء هذا.</string>
     <string name="_100">100%</string>
 
     <string-array name="marimo_frequencies">

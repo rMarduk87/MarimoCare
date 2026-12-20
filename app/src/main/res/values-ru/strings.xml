@@ -410,6 +410,7 @@
     <string name="ach_desc_51">Вы добавили свое первое украшение в аквариум маримо.</string>
     <string name="ach_desc_52">Вы украсили 3 разных аквариума маримо.</string>
     <string name="ach_desc_53">Вы добавили 10 или более украшений в своей коллекции.</string>
+    <string name="ach_desc_54">Вода заменена после того, как маримо был просрочен более чем на 150 дней.</string>
     <string name="ach_tit_1">Первый Маримо</string>
     <string name="ach_tit_2">Динамичный Дуэт</string>
     <string name="ach_tit_3">Трио</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">Штрих в интерьере</string>
     <string name="ach_tit_52">Декоратор</string>
     <string name="ach_tit_53">Дизайнер интерьера</string>
+    <string name="ach_tit_54">С возвращением</string>
 
     <string name="ach_type_marimo">маримо</string>
     <string name="ach_type_marimos">маримо</string>
@@ -543,6 +545,7 @@
     <string name="ach_des_51">Добавьте хотя бы одно украшение (гальку, камень, кристалл и т. д.) в аквариум любого маримо через форму добавления или редактирования.</string>
     <string name="ach_des_52">Добавьте хотя бы одно украшение 3 разным маримо в вашей коллекции.</string>
     <string name="ach_des_53">Добавляйте украшения своим маримо, пока их общее количество во всей коллекции не достигнет 10.</string>
+    <string name="ach_des_54">Допустите, чтобы замена воды у маримо была просрочена более чем на 150 дней, а затем замените воду. Достижение откроется сразу после записи этой замены воды.</string>
 
     <string-array name="marimo_frequencies">
         <item>Каждые 7 дней (Раз в неделю)</item>

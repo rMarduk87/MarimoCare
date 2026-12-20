@@ -410,6 +410,7 @@
     <string name="ach_desc_51">Ajout de votre première décoration au pot d\'un marimo.</string>
     <string name="ach_desc_52">3 pots de marimo différents ornés de décorations.</string>
     <string name="ach_desc_53">10 décorations ou plus ajoutées dans toute votre collection.</string>
+    <string name="ach_desc_54">Vous avez changé l\'eau après qu\'un marimo avait plus de 150 jours de retard.</string>
     <string name="ach_tit_1">Premier Marimo</string>
     <string name="ach_tit_2">Duo Dynamique</string>
     <string name="ach_tit_3">Trio</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">Touche d\'intérieur</string>
     <string name="ach_tit_52">Décorateur</string>
     <string name="ach_tit_53">Architecte d\'intérieur</string>
+    <string name="ach_tit_54">Bon retour</string>
 
     <string name="ach_type_marimo">marimo</string>
     <string name="ach_type_marimos">marimos</string>
@@ -543,6 +545,7 @@
     <string name="ach_des_51">Ajoutez au moins une décoration (galet, roche, cristal, etc.) au pot de n\'importe quel marimo via le formulaire Ajouter ou Modifier.</string>
     <string name="ach_des_52">Ajoutez au moins une décoration à 3 marimos différents de votre collection.</string>
     <string name="ach_des_53">Ajoutez des décorations à vos marimos jusqu\'à ce que le nombre total dans toute votre collection atteigne 10.</string>
+    <string name="ach_des_54">Laissez le changement d\'eau d\'un marimo prendre plus de 150 jours de retard, puis changez son eau. Le succès se débloque dès que ce changement d\'eau est enregistré.</string>
 
     <string-array name="marimo_frequencies">
         <item>Tous les 7 jours (Hebdomadaire)</item>

@@ -411,6 +411,7 @@
     <string name="ach_desc_51">まりもの容器に最初のデコレーションを追加しました。</string>
     <string name="ach_desc_52">3つの異なるまりもの容器をデコレーションで飾りました。</string>
     <string name="ach_desc_53">コレクション全体で10個以上のデコレーションを追加しました。</string>
+    <string name="ach_desc_54">まりもの水換えが150日以上期限切れになった後に水換えをしました。</string>
     <string name="ach_tit_1">初めてのマリモ</string>
     <string name="ach_tit_2">ダイナミックデュオ</string>
     <string name="ach_tit_3">トリオ</string>
@@ -464,6 +465,7 @@
     <string name="ach_tit_51">インテリアタッチ</string>
     <string name="ach_tit_52">デコレーター</string>
     <string name="ach_tit_53">インテリアデザイナー</string>
+    <string name="ach_tit_54">おかえりなさい</string>
 
     <string name="ach_type_marimo">マリモ</string>
     <string name="ach_type_marimos">マリモ</string>
@@ -544,6 +546,7 @@
     <string name="ach_des_51">追加または編集フォームから、まりもの容器に少なくとも1つのデコレーション（小石、岩、クリスタルなど）を追加してください。</string>
     <string name="ach_des_52">コレクション内の3つの異なるまりもに少なくとも1つのデコレーションを追加してください。</string>
     <string name="ach_des_53">コレクション全体の合計数が10に達するまで、まりもにデコレーションを追加してください。</string>
+    <string name="ach_des_54">まりもの水換えを150日以上期限切れにしてから水換えを行ってください。その水換えが記録されるとすぐに実績が解除されます。</string>
     <string name="_100">100%</string>
 
 

@@ -1048,6 +1048,8 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
         val context = requireContext()
         viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
             var anyEarlyBird = false
+            var anyWelcomeBack = false
+            val today = LocalDate.now()
 
             list.forEach {
                 val marimo = RepositoryManager.marimoRepository.getMarimo(it.id)
@@ -1057,10 +1059,22 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                     if (marimo.nextChange.isNotBlank()) {
                         try {
                             val nextChangeDate = LocalDate.parse(marimo.nextChange)
-                            val today = LocalDate.now()
                             val daysUntilDeadline = ChronoUnit.DAYS.between(today, nextChangeDate)
                             if (daysUntilDeadline >= 2) {
                                 anyEarlyBird = true
+                            }
+                        } catch (_: Exception) {
+                            // ignore
+                        }
+                    }
+
+                    val previousLastChanged = marimo.lastChanged
+                    if (!previousLastChanged.isNullOrBlank()) {
+                        try {
+                            val lastChangedDate = LocalDate.parse(previousLastChanged)
+                            val daysWithoutChange = ChronoUnit.DAYS.between(lastChangedDate, today)
+                            if (daysWithoutChange > 150) {
+                                anyWelcomeBack = true
                             }
                         } catch (_: Exception) {
                             // ignore
@@ -1104,6 +1118,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
             val meta = mutableMapOf<String, Any>()
             if (anyEarlyBird) meta["earned_early_bird"] = true
             if (overdueTotalCount >= 10) meta["overdue_log_count"] = true
+            if (anyWelcomeBack) meta["welcome_back"] = true
 
             AchievementManager.recalculateAll(
                 showDialogEarned = true,

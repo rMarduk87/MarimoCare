@@ -412,6 +412,7 @@
     <string name="ach_desc_51">Deine erste Dekoration zum Topf eines Marimos hinzugefügt.</string>
     <string name="ach_desc_52">3 verschiedene Marimo-Töpfe mit Dekorationen geschmückt.</string>
     <string name="ach_desc_53">10 oder mehr Dekorationen in deiner gesamten Sammlung hinzugefügt.</string>
+    <string name="ach_desc_54">Wasser gewechselt, nachdem ein Marimo mehr als 150 Tage überfällig war.</string>
     <string name="ach_tit_1">Erstes Marimo</string>
     <string name="ach_tit_2">Dynamisches Duo</string>
     <string name="ach_tit_3">Trio</string>
@@ -465,6 +466,7 @@
     <string name="ach_tit_51">Inneneinrichtung</string>
     <string name="ach_tit_52">Dekorateur</string>
     <string name="ach_tit_53">Innenarchitekt</string>
+    <string name="ach_tit_54">Willkommen zurück</string>
 
     <string name="ach_type_marimo">Marimo</string>
     <string name="ach_type_marimos">Marimos</string>
@@ -545,6 +547,7 @@
     <string name="ach_des_51">Füge mindestens eine Dekoration (Kiesel, Stein, Kristall usw.) zum Topf eines Marimos über das Hinzufügen- oder Bearbeiten-Formular hinzu.</string>
     <string name="ach_des_52">Füge mindestens eine Dekoration zu 3 verschiedenen Marimos in deiner Sammlung hinzu.</string>
     <string name="ach_des_53">Füge Dekorationen zu deinen Marimos hinzu, bis die Gesamtzahl in deiner gesamten Sammlung 10 erreicht.</string>
+    <string name="ach_des_54">Lass den Wasserwechsel eines Marimos mehr als 150 Tage überfällig werden und wechsle dann das Wasser. Der Erfolg wird freigeschaltet, sobald dieser Wasserwechsel protokolliert wird.</string>
 
     <string-array name="marimo_frequencies">
         <item>Alle 7 Tage (wöchentlich)</item>

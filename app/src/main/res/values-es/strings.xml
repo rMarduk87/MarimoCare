@@ -410,6 +410,7 @@
     <string name="ach_desc_51">Agregada tu primera decoración al bote de un marimo.</string>
     <string name="ach_desc_52">Adornados 3 botes de marimo diferentes con decoraciones.</string>
     <string name="ach_desc_53">Agregadas 10 o más decoraciones en toda tu colección.</string>
+    <string name="ach_desc_54">Cambiaste el agua después de que un marimo estuviera atrasado por más de 150 días.</string>
     <string name="ach_tit_1">Primer Marimo</string>
     <string name="ach_tit_2">Dúo Dinámico</string>
     <string name="ach_tit_3">Trío</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">Toque interior</string>
     <string name="ach_tit_52">Decorador</string>
     <string name="ach_tit_53">Diseñador de interiores</string>
+    <string name="ach_tit_54">Bienvenido de nuevo</string>
 
     <string name="ach_type_marimo">marimo</string>
     <string name="ach_type_marimos">marimos</string>
@@ -543,6 +545,7 @@
     <string name="ach_des_51">Agrega al menos una decoración (guijarro, roca, cristal, etc.) al bote de cualquier marimo a través del formulario Agregar o Editar.</string>
     <string name="ach_des_52">Agrega al menos una decoración a 3 marimos diferentes de tu colección.</string>
     <string name="ach_des_53">Agrega decoraciones a tus marimos hasta que el recuento total en toda tu colección llegue a 10.</string>
+    <string name="ach_des_54">Deja que el cambio de agua de un marimo se atrase más de 150 días y luego cambia su agua. El logro se desbloquea en cuanto se registra ese cambio de agua.</string>
 
     <string-array name="marimo_frequencies">
         <item>Cada 7 días (semanal)</item>

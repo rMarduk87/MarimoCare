@@ -413,6 +413,7 @@
     <string name="ach_desc_51">เพิ่มของตกแต่งชิ้นแรกของคุณลงในโหลมาริโมะ</string>
     <string name="ach_desc_52">ตกแต่งโหลมาริโมะ 3 ใบที่แตกต่างกันด้วยของตกแต่ง</string>
     <string name="ach_desc_53">เพิ่มของตกแต่ง 10 ชิ้นขึ้นไปในคอลเลกชันของคุณ</string>
+    <string name="ach_desc_54">เปลี่ยนน้ำหลังจากมาริโมะเกินกำหนดมากกว่า 150 วัน</string>
     <string name="ach_tit_1">มาริโมะก้อนแรก</string>
     <string name="ach_tit_2">คู่หูดูโอ</string>
     <string name="ach_tit_3">สามสหาย</string>
@@ -466,6 +467,7 @@
     <string name="ach_tit_51">สัมผัสภายใน</string>
     <string name="ach_tit_52">นักตกแต่ง</string>
     <string name="ach_tit_53">มัณฑนากร</string>
+    <string name="ach_tit_54">ยินดีต้อนรับกลับมา</string>
 
     <string name="ach_type_marimo">มาริโมะ</string>
     <string name="ach_type_marimos">มาริโมะ</string>
@@ -546,6 +548,7 @@
     <string name="ach_des_51">เพิ่มของตกแต่งอย่างน้อยหนึ่งชิ้น (กรวด หิน คริสตัล ฯลฯ) ลงในโหลมาริโมะผ่านแบบฟอร์มเพิ่มหรือแก้ไข</string>
     <string name="ach_des_52">เพิ่มของตกแต่งอย่างน้อยหนึ่งชิ้นให้กับมาริโมะ 3 ตัวที่แตกต่างกันในคอลเลกชันของคุณ</string>
     <string name="ach_des_53">เพิ่มของตกแต่งให้กับมาริโมะของคุณจนกว่าจำนวนรวมในคอลเลกชันทั้งหมดจะถึง 10</string>
+    <string name="ach_des_54">ปล่อยให้การเปลี่ยนน้ำของมาริโมะเกินกำหนดมากกว่า 150 วัน จากนั้นจึงเปลี่ยนน้ำ ความสำเร็จจะปลดล็อกทันทีที่บันทึกการเปลี่ยนน้ำนั้น</string>
     <string name="_100">100%</string>
 
     <string-array name="marimo_frequencies">

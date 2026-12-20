@@ -412,6 +412,7 @@
     <string name="ach_desc_51">Aggiunta la tua prima decorazione al vaso di un marimo.</string>
     <string name="ach_desc_52">Adornato 3 diversi vasi di marimo con decorazioni.</string>
     <string name="ach_desc_53">Aggiunte 10 o più decorazioni in tutta la tua collezione.</string>
+    <string name="ach_desc_54">Cambiata l\'acqua dopo che un marimo era in ritardo di oltre 150 giorni.</string>
     <string name="ach_tit_1">Primo Marimo</string>
     <string name="ach_tit_2">Duo Dinamico</string>
     <string name="ach_tit_3">Trio</string>
@@ -465,6 +466,7 @@
     <string name="ach_tit_51">Tocco d\'interni</string>
     <string name="ach_tit_52">Decoratore</string>
     <string name="ach_tit_53">Interior Designer</string>
+    <string name="ach_tit_54">Bentornato</string>
 
     <string name="ach_type_marimo">marimo</string>
     <string name="ach_type_marimos">marimo</string>
@@ -545,6 +547,7 @@
     <string name="ach_des_51">Aggiungi almeno una decorazione (ghiaia, roccia, cristallo, ecc.) al vaso di qualsiasi marimo tramite il modulo Aggiungi o Modifica.</string>
     <string name="ach_des_52">Aggiungi almeno una decorazione a 3 diversi marimo nella tua collezione.</string>
     <string name="ach_des_53">Aggiungi decorazioni ai tuoi marimo fino a quando il conteggio totale in tutta la tua collezione raggiunge 10.</string>
+    <string name="ach_des_54">Lascia che il cambio d\'acqua di un marimo superi i 150 giorni di ritardo, poi cambia la sua acqua. L\'obiettivo si sblocca non appena quel cambio d\'acqua viene registrato.</string>
 
     <string-array name="marimo_frequencies">
         <item>Ogni 7 giorni (settimanale)</item>

@@ -8,10 +8,14 @@ import androidx.activity.enableEdgeToEdge
 import androidx.annotation.RequiresApi
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.NavHostFragment
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import rpt.tool.marimocare.databinding.ActivityMainBinding
 import rpt.com.base.BaseActivity
 import rpt.tool.marimocare.ui.dashboard.DashboardFragmentDirections
+import rpt.tool.marimocare.utils.managers.AchievementManager
 
 class MainActivity : BaseActivity() {
     private lateinit var binding: ActivityMainBinding
@@ -25,6 +29,11 @@ class MainActivity : BaseActivity() {
         setContentView(binding.root)
         hideSystemBars()
         handleIntent(intent)
+        lifecycleScope.launch(Dispatchers.IO) {
+            AchievementManager.updateAchievement(MarimoCareApplication.instance,R.raw.achievement,
+                R.raw.achievement_detail)
+        }
+
     }
 
 
