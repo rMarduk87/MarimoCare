@@ -410,6 +410,7 @@
     <string name="ach_desc_51">Вы добавили свое первое украшение в аквариум маримо.</string>
     <string name="ach_desc_52">Вы украсили 3 разных аквариума маримо.</string>
     <string name="ach_desc_53">Вы добавили 10 или более украшений в своей коллекции.</string>
+    <string name="ach_desc_54">Вода заменена после того, как маримо был просрочен более чем на 150 дней.</string>
     <string name="ach_tit_1">Первый Маримо</string>
     <string name="ach_tit_2">Динамичный Дуэт</string>
     <string name="ach_tit_3">Трио</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">Штрих в интерьере</string>
     <string name="ach_tit_52">Декоратор</string>
     <string name="ach_tit_53">Дизайнер интерьера</string>
+    <string name="ach_tit_54">С возвращением</string>
 
     <string name="ach_type_marimo">маримо</string>
     <string name="ach_type_marimos">маримо</string>
@@ -543,6 +545,7 @@
     <string name="ach_des_51">Добавьте хотя бы одно украшение (гальку, камень, кристалл и т. д.) в аквариум любого маримо через форму добавления или редактирования.</string>
     <string name="ach_des_52">Добавьте хотя бы одно украшение 3 разным маримо в вашей коллекции.</string>
     <string name="ach_des_53">Добавляйте украшения своим маримо, пока их общее количество во всей коллекции не достигнет 10.</string>
+    <string name="ach_des_54">Допустите, чтобы замена воды у маримо была просрочена более чем на 150 дней, а затем замените воду. Достижение откроется сразу после записи этой замены воды.</string>
 
     <string-array name="marimo_frequencies">
         <item>Каждые 7 дней (Раз в неделю)</item>
@@ -844,4 +847,24 @@
     <string name="next_change_in">Следующая смена через</string>
     <string name="error">Ошибка</string>
     <string name="day_format">д</string>
+    <string name="recovery_channel_name">Мягкие напоминания</string>
+    <string name="recovery_channel_description">Редкие деликатные напоминания, если смена воды давно просрочена</string>
+    <string name="recovery_title_gentle">Прошло немало времени</string>
+    <string name="recovery_message_gentle_one">Прошло немало времени — возможно, %1$s порадуется свежей воде, когда у вас будет минутка.</string>
+    <string name="recovery_message_gentle_many">Прошло немало времени — возможно, эти маримо порадуются свежей воде, когда у вас будет минутка:\n%1$s</string>
+    <string name="recovery_title_checkin">Ненавязчивое напоминание</string>
+    <string name="recovery_message_checkin_one">Просто дружеское напоминание: у %1$s не меняли воду уже пару месяцев. Откройте приложение, когда будете готовы.</string>
+    <string name="recovery_message_checkin_many">Просто дружеское напоминание: у этих маримо не меняли воду уже пару месяцев:\n%1$s</string>
+    <string name="recovery_title_final">Мы пока приостановим напоминания</string>
+    <string name="recovery_message_final_one">Прошло несколько месяцев с последней смены воды для %1$s. После этого сообщения мы поставим напоминания на паузу — отметьте смену, когда вернётесь.</string>
+    <string name="recovery_message_final_many">Прошло несколько месяцев с последней смены воды для этих маримо. После этого сообщения мы поставим напоминания на паузу:\n%1$s</string>
+    <string name="widget_description">Быстрый просмотр количества маримо и статуса смены воды</string>
+    <string name="widget_status_all_good">Всё актуально</string>
+    <string name="widget_status_empty">Маримо пока нет</string>
+    <string name="widget_status_overdue">%1$d просрочено</string>
+    <string name="widget_status_due_today">%1$d сегодня</string>
+    <string name="widget_status_due_soon">%1$d скоро</string>
+    <string name="widget_setup_title">Ваши маримо всегда на виду</string>
+    <string name="widget_setup_message">Добавьте виджет MarimoCare на главный экран:\n\n1. Нажмите и удерживайте пустое место на главном экране.\n2. Выберите «Виджеты».\n3. Найдите MarimoCare и перетащите виджет на экран.</string>
+    <string name="widget_setup_dismiss">Понятно</string>
 </resources>

@@ -413,6 +413,7 @@
     <string name="ach_desc_51">เพิ่มของตกแต่งชิ้นแรกของคุณลงในโหลมาริโมะ</string>
     <string name="ach_desc_52">ตกแต่งโหลมาริโมะ 3 ใบที่แตกต่างกันด้วยของตกแต่ง</string>
     <string name="ach_desc_53">เพิ่มของตกแต่ง 10 ชิ้นขึ้นไปในคอลเลกชันของคุณ</string>
+    <string name="ach_desc_54">เปลี่ยนน้ำหลังจากมาริโมะเกินกำหนดมากกว่า 150 วัน</string>
     <string name="ach_tit_1">มาริโมะก้อนแรก</string>
     <string name="ach_tit_2">คู่หูดูโอ</string>
     <string name="ach_tit_3">สามสหาย</string>
@@ -466,6 +467,7 @@
     <string name="ach_tit_51">สัมผัสภายใน</string>
     <string name="ach_tit_52">นักตกแต่ง</string>
     <string name="ach_tit_53">มัณฑนากร</string>
+    <string name="ach_tit_54">ยินดีต้อนรับกลับมา</string>
 
     <string name="ach_type_marimo">มาริโมะ</string>
     <string name="ach_type_marimos">มาริโมะ</string>
@@ -546,6 +548,7 @@
     <string name="ach_des_51">เพิ่มของตกแต่งอย่างน้อยหนึ่งชิ้น (กรวด หิน คริสตัล ฯลฯ) ลงในโหลมาริโมะผ่านแบบฟอร์มเพิ่มหรือแก้ไข</string>
     <string name="ach_des_52">เพิ่มของตกแต่งอย่างน้อยหนึ่งชิ้นให้กับมาริโมะ 3 ตัวที่แตกต่างกันในคอลเลกชันของคุณ</string>
     <string name="ach_des_53">เพิ่มของตกแต่งให้กับมาริโมะของคุณจนกว่าจำนวนรวมในคอลเลกชันทั้งหมดจะถึง 10</string>
+    <string name="ach_des_54">ปล่อยให้การเปลี่ยนน้ำของมาริโมะเกินกำหนดมากกว่า 150 วัน จากนั้นจึงเปลี่ยนน้ำ ความสำเร็จจะปลดล็อกทันทีที่บันทึกการเปลี่ยนน้ำนั้น</string>
     <string name="_100">100%</string>
 
     <string-array name="marimo_frequencies">
@@ -847,4 +850,24 @@
     <string name="next_change_in">เปลี่ยนครั้งต่อไปใน</string>
     <string name="error">ข้อผิดพลาด</string>
     <string name="day_format">ว</string>
+    <string name="recovery_channel_name">การแจ้งเตือนแบบนุ่มนวล</string>
+    <string name="recovery_channel_description">การแจ้งเตือนเบา ๆ เป็นครั้งคราวเมื่อเลยกำหนดเปลี่ยนน้ำมานานแล้ว</string>
+    <string name="recovery_title_gentle">ผ่านมานานพอสมควรแล้ว</string>
+    <string name="recovery_message_gentle_one">ผ่านมานานแล้ว — %1$s อาจดีใจที่ได้น้ำสะอาดเมื่อคุณมีเวลาว่างสักครู่</string>
+    <string name="recovery_message_gentle_many">ผ่านมานานแล้ว — มาริโมะเหล่านี้อาจดีใจที่ได้น้ำสะอาดเมื่อคุณมีเวลาว่างสักครู่:\n%1$s</string>
+    <string name="recovery_title_checkin">ทักทายเบา ๆ</string>
+    <string name="recovery_message_checkin_one">แจ้งเตือนอย่างเป็นมิตร: %1$s ไม่ได้เปลี่ยนน้ำมาประมาณสองเดือนแล้ว เปิดแอปเมื่อคุณพร้อมได้เลย</string>
+    <string name="recovery_message_checkin_many">แจ้งเตือนอย่างเป็นมิตร: มาริโมะเหล่านี้ไม่ได้เปลี่ยนน้ำมาประมาณสองเดือนแล้ว:\n%1$s</string>
+    <string name="recovery_title_final">เราจะหยุดการแจ้งเตือนไว้ชั่วคราว</string>
+    <string name="recovery_message_final_one">ผ่านมาหลายเดือนแล้วตั้งแต่เปลี่ยนน้ำให้ %1$s ครั้งล่าสุด หลังจากข้อความนี้เราจะหยุดแจ้งเตือนไว้ชั่วคราว</string>
+    <string name="recovery_message_final_many">ผ่านมาหลายเดือนแล้วตั้งแต่เปลี่ยนน้ำให้มาริโมะเหล่านี้ครั้งล่าสุด หลังจากข้อความนี้เราจะหยุดแจ้งเตือนไว้ชั่วคราว:\n%1$s</string>
+    <string name="widget_description">ดูจำนวนมาริโมะและสถานะการเปลี่ยนน้ำได้อย่างรวดเร็ว</string>
+    <string name="widget_status_all_good">ดูแลครบถ้วนแล้ว</string>
+    <string name="widget_status_empty">ยังไม่มีมาริโมะ</string>
+    <string name="widget_status_overdue">เลยกำหนด %1$d รายการ</string>
+    <string name="widget_status_due_today">ครบกำหนดวันนี้ %1$d</string>
+    <string name="widget_status_due_soon">ใกล้ครบกำหนด %1$d</string>
+    <string name="widget_setup_title">ดูแลมาริโมะได้ทุกเมื่อ</string>
+    <string name="widget_setup_message">เพิ่มวิดเจ็ต MarimoCare ไปยังหน้าจอหลัก:\n\n1. แตะพื้นที่ว่างบนหน้าจอหลักค้างไว้\n2. แตะวิดเจ็ต\n3. ค้นหา MarimoCare แล้วลากวิดเจ็ตไปยังหน้าจอ</string>
+    <string name="widget_setup_dismiss">เข้าใจแล้ว</string>
 </resources>

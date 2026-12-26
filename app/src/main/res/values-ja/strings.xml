@@ -411,6 +411,7 @@
     <string name="ach_desc_51">まりもの容器に最初のデコレーションを追加しました。</string>
     <string name="ach_desc_52">3つの異なるまりもの容器をデコレーションで飾りました。</string>
     <string name="ach_desc_53">コレクション全体で10個以上のデコレーションを追加しました。</string>
+    <string name="ach_desc_54">まりもの水換えが150日以上期限切れになった後に水換えをしました。</string>
     <string name="ach_tit_1">初めてのマリモ</string>
     <string name="ach_tit_2">ダイナミックデュオ</string>
     <string name="ach_tit_3">トリオ</string>
@@ -464,6 +465,7 @@
     <string name="ach_tit_51">インテリアタッチ</string>
     <string name="ach_tit_52">デコレーター</string>
     <string name="ach_tit_53">インテリアデザイナー</string>
+    <string name="ach_tit_54">おかえりなさい</string>
 
     <string name="ach_type_marimo">マリモ</string>
     <string name="ach_type_marimos">マリモ</string>
@@ -544,6 +546,7 @@
     <string name="ach_des_51">追加または編集フォームから、まりもの容器に少なくとも1つのデコレーション（小石、岩、クリスタルなど）を追加してください。</string>
     <string name="ach_des_52">コレクション内の3つの異なるまりもに少なくとも1つのデコレーションを追加してください。</string>
     <string name="ach_des_53">コレクション全体の合計数が10に達するまで、まりもにデコレーションを追加してください。</string>
+    <string name="ach_des_54">まりもの水換えを150日以上期限切れにしてから水換えを行ってください。その水換えが記録されるとすぐに実績が解除されます。</string>
     <string name="_100">100%</string>
 
 
@@ -849,4 +852,24 @@
     <string name="next_change_in">次の交換まで：</string>
     <string name="error">エラー</string>
     <string name="day_format">日</string>
+    <string name="recovery_channel_name">やさしいお知らせ</string>
+    <string name="recovery_channel_description">水換えが長期間行われていないときの、さりげないリマインダー</string>
+    <string name="recovery_title_gentle">お久しぶりです</string>
+    <string name="recovery_message_gentle_one">少し時間が経ちました。お時間のあるときに、%1$sへ新鮮なお水を入れてあげましょう。</string>
+    <string name="recovery_message_gentle_many">少し時間が経ちました。お時間のあるときに、次のマリモへ新鮮なお水を入れてあげましょう：\n%1$s</string>
+    <string name="recovery_title_checkin">やさしいお知らせ</string>
+    <string name="recovery_message_checkin_one">ご無沙汰しています。%1$sの水換えから2か月ほど経ちました。準備ができたらアプリを開いてください。</string>
+    <string name="recovery_message_checkin_many">ご無沙汰しています。次のマリモの水換えから2か月ほど経ちました：\n%1$s</string>
+    <string name="recovery_title_final">リマインダーを一時停止します</string>
+    <string name="recovery_message_final_one">%1$sの最後の水換えから数か月が経ちました。この通知を最後に、しばらくリマインダーをお休みします。</string>
+    <string name="recovery_message_final_many">次のマリモの最後の水換えから数か月が経ちました。この通知を最後に、しばらくリマインダーをお休みします：\n%1$s</string>
+    <string name="widget_description">マリモの数と水換えの状況をひと目で確認できます</string>
+    <string name="widget_status_all_good">すべて良好です</string>
+    <string name="widget_status_empty">マリモがまだいません</string>
+    <string name="widget_status_overdue">%1$d件 期限切れ</string>
+    <string name="widget_status_due_today">%1$d件 今日が期限</string>
+    <string name="widget_status_due_soon">%1$d件 まもなく期限</string>
+    <string name="widget_setup_title">マリモをいつも見える場所に</string>
+    <string name="widget_setup_message">MarimoCare のウィジェットをホーム画面に追加しましょう。\n\n1. ホーム画面の何もない場所を長押しします。\n2. ウィジェットをタップします。\n3. MarimoCare を探し、ウィジェットをホーム画面にドラッグします。</string>
+    <string name="widget_setup_dismiss">OK</string>
 </resources>

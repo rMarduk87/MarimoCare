@@ -221,4 +221,16 @@ interface MarimoDao {
     @Transaction
     @Query("SELECT * FROM achievement_details where achievement_id =:id ")
     suspend fun getAchievementDetail(id: Int): AchievementDetailModel
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertAchievementsIgnore(achievements: List<AchievementModel>)
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertAchievementDetailsIgnore(details: List<AchievementDetailModel>)
+
+    @Query("SELECT id FROM achievement")
+    suspend fun getAchievementIds(): List<Int>
+
+    @Query("SELECT id FROM achievement_details")
+    suspend fun getAchievementDetailIds(): List<Int>
 }

@@ -418,6 +418,29 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
             val current = alertPager.currentItem
             if (current < alertPagerAdapter.itemCount - 1) alertPager.setCurrentItem(current + 1, true)
         }
+
+        binding.root.post {
+            showWidgetSetupDialogIfNeeded()
+        }
+    }
+
+    private fun showWidgetSetupDialogIfNeeded() {
+        if (!SharedPreferencesManager.showWidgetDialog) return
+        SharedPreferencesManager.showWidgetDialog = false
+
+        val view = layoutInflater.inflate(R.layout.dialog_widget_setup, null)
+        val dialog = AlertDialog.Builder(requireContext())
+            .setView(view)
+            .create()
+
+        dialog.window?.setBackgroundDrawableResource(android.R.color.transparent)
+        view.findViewById<View>(R.id.btnWidgetDialogClose).setOnClickListener {
+            dialog.dismiss()
+        }
+        view.findViewById<View>(R.id.btnWidgetDialogGotIt).setOnClickListener {
+            dialog.dismiss()
+        }
+        dialog.show()
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
@@ -1048,6 +1071,8 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
         val context = requireContext()
         viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
             var anyEarlyBird = false
+            var anyWelcomeBack = false
+            val today = LocalDate.now()
 
             list.forEach {
                 val marimo = RepositoryManager.marimoRepository.getMarimo(it.id)
@@ -1057,10 +1082,22 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
                     if (marimo.nextChange.isNotBlank()) {
                         try {
                             val nextChangeDate = LocalDate.parse(marimo.nextChange)
-                            val today = LocalDate.now()
                             val daysUntilDeadline = ChronoUnit.DAYS.between(today, nextChangeDate)
                             if (daysUntilDeadline >= 2) {
                                 anyEarlyBird = true
+                            }
+                        } catch (_: Exception) {
+                            // ignore
+                        }
+                    }
+
+                    val previousLastChanged = marimo.lastChanged
+                    if (!previousLastChanged.isNullOrBlank()) {
+                        try {
+                            val lastChangedDate = LocalDate.parse(previousLastChanged)
+                            val daysWithoutChange = ChronoUnit.DAYS.between(lastChangedDate, today)
+                            if (daysWithoutChange > 150) {
+                                anyWelcomeBack = true
                             }
                         } catch (_: Exception) {
                             // ignore
@@ -1104,6 +1141,7 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
             val meta = mutableMapOf<String, Any>()
             if (anyEarlyBird) meta["earned_early_bird"] = true
             if (overdueTotalCount >= 10) meta["overdue_log_count"] = true
+            if (anyWelcomeBack) meta["welcome_back"] = true
 
             AchievementManager.recalculateAll(
                 showDialogEarned = true,

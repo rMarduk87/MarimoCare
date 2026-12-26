@@ -206,16 +206,30 @@ class ChangeWaterEventHook(
                 if (marimo != null) {
 
                     val lastChanged = AppUtils.getCurrentDate()
+                    val today = LocalDate.now()
                     var earlyBird = false
+                    var welcomeBack = false
 
                     if (marimo.nextChange.isNotBlank()) {
                         try {
                             val nextChangeDate = LocalDate.parse(marimo.nextChange)
-                            val today = LocalDate.now()
                             val daysUntilDeadline = ChronoUnit.DAYS.between(today,
                                 nextChangeDate)
                             if (daysUntilDeadline >= 2) {
                                 earlyBird = true
+                            }
+                        } catch (_: Exception) {
+                            // ignore
+                        }
+                    }
+
+                    val previousLastChanged = marimo.lastChanged
+                    if (!previousLastChanged.isNullOrBlank()) {
+                        try {
+                            val lastChangedDate = LocalDate.parse(previousLastChanged)
+                            val daysWithoutChange = ChronoUnit.DAYS.between(lastChangedDate, today)
+                            if (daysWithoutChange > 150) {
+                                welcomeBack = true
                             }
                         } catch (_: Exception) {
                             // ignore
@@ -277,6 +291,7 @@ class ChangeWaterEventHook(
                     val meta = mutableMapOf<String, Any>()
                     if (earlyBird) meta["earned_early_bird"] = true
                     if (overdueTotalCount >= 10) meta["overdue_log_count"] = true
+                    if (welcomeBack) meta["welcome_back"] = true
 
                     AchievementManager.recalculateAll(
                         showDialogEarned = true,

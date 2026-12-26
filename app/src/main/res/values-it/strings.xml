@@ -412,6 +412,7 @@
     <string name="ach_desc_51">Aggiunta la tua prima decorazione al vaso di un marimo.</string>
     <string name="ach_desc_52">Adornato 3 diversi vasi di marimo con decorazioni.</string>
     <string name="ach_desc_53">Aggiunte 10 o più decorazioni in tutta la tua collezione.</string>
+    <string name="ach_desc_54">Cambiata l\'acqua dopo che un marimo era in ritardo di oltre 150 giorni.</string>
     <string name="ach_tit_1">Primo Marimo</string>
     <string name="ach_tit_2">Duo Dinamico</string>
     <string name="ach_tit_3">Trio</string>
@@ -465,6 +466,7 @@
     <string name="ach_tit_51">Tocco d\'interni</string>
     <string name="ach_tit_52">Decoratore</string>
     <string name="ach_tit_53">Interior Designer</string>
+    <string name="ach_tit_54">Bentornato</string>
 
     <string name="ach_type_marimo">marimo</string>
     <string name="ach_type_marimos">marimo</string>
@@ -545,6 +547,7 @@
     <string name="ach_des_51">Aggiungi almeno una decorazione (ghiaia, roccia, cristallo, ecc.) al vaso di qualsiasi marimo tramite il modulo Aggiungi o Modifica.</string>
     <string name="ach_des_52">Aggiungi almeno una decorazione a 3 diversi marimo nella tua collezione.</string>
     <string name="ach_des_53">Aggiungi decorazioni ai tuoi marimo fino a quando il conteggio totale in tutta la tua collezione raggiunge 10.</string>
+    <string name="ach_des_54">Lascia che il cambio d\'acqua di un marimo superi i 150 giorni di ritardo, poi cambia la sua acqua. L\'obiettivo si sblocca non appena quel cambio d\'acqua viene registrato.</string>
 
     <string-array name="marimo_frequencies">
         <item>Ogni 7 giorni (settimanale)</item>
@@ -849,4 +852,24 @@
     <string name="next_change_in">Prossimo cambio tra</string>
     <string name="error">Errore</string>
     <string name="day_format">g</string>
+    <string name="recovery_channel_name">Promemoria gentili di recupero</string>
+    <string name="recovery_channel_description">Promemoria occasionali e gentili quando un cambio d\'acqua è in ritardo da molto tempo</string>
+    <string name="recovery_title_gentle">È passato un po\' di tempo</string>
+    <string name="recovery_message_gentle_one">È passato un po\' di tempo: %1$s potrebbe apprezzare dell\'acqua fresca appena hai un momento.</string>
+    <string name="recovery_message_gentle_many">È passato un po\' di tempo: questi marimo potrebbero apprezzare dell\'acqua fresca appena hai un momento:\n%1$s</string>
+    <string name="recovery_title_checkin">Un piccolo promemoria</string>
+    <string name="recovery_message_checkin_one">Solo un saluto gentile: %1$s non riceve acqua fresca da un paio di mesi. Apri l\'app quando sei pronto.</string>
+    <string name="recovery_message_checkin_many">Solo un saluto gentile: questi marimo non ricevono acqua fresca da un paio di mesi:\n%1$s</string>
+    <string name="recovery_title_final">Sospendiamo i promemoria per ora</string>
+    <string name="recovery_message_final_one">Sono passati alcuni mesi dall\'ultimo cambio d\'acqua di %1$s. Dopo questo avviso metteremo in pausa i promemoria: registra un cambio quando torni.</string>
+    <string name="recovery_message_final_many">Sono passati alcuni mesi dall\'ultimo cambio d\'acqua di questi marimo. Dopo questo avviso metteremo in pausa i promemoria:\n%1$s</string>
+    <string name="widget_description">Visualizza rapidamente il numero dei tuoi Marimo e lo stato dei cambi d\'acqua</string>
+    <string name="widget_status_all_good">Tutto aggiornato</string>
+    <string name="widget_status_empty">Nessun marimo ancora</string>
+    <string name="widget_status_overdue">%1$d in ritardo</string>
+    <string name="widget_status_due_today">%1$d da cambiare oggi</string>
+    <string name="widget_status_due_soon">%1$d in scadenza</string>
+    <string name="widget_setup_title">Tieni i tuoi marimo sempre in vista</string>
+    <string name="widget_setup_message">Aggiungi il widget MarimoCare alla schermata Home:\n\n1. Tieni premuto uno spazio vuoto nella schermata Home.\n2. Tocca Widget.\n3. Cerca MarimoCare e trascina il widget sulla schermata.</string>
+    <string name="widget_setup_dismiss">Capito</string>
 </resources>

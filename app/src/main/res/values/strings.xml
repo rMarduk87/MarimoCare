@@ -360,6 +360,7 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="ach_51" translatable="false">🪨</string>
     <string name="ach_52" translatable="false">🎨</string>
     <string name="ach_53" translatable="false">🏺</string>
+    <string name="ach_54" translatable="false">👋</string>
     <string name="locked_24">Locked (24)</string>
     <string name="ach_desc_1">Added your very first marimo to the collection.</string>
     <string name="ach_desc_2">You have 2 marimos — they have company now!</string>
@@ -414,6 +415,7 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="ach_desc_51">Added your first decoration to a marimo\'s pot.</string>
     <string name="ach_desc_52">Adorned 3 different marimo pots with decorations.</string>
     <string name="ach_desc_53">Added 10 or more decorations across your collection.</string>
+    <string name="ach_desc_54">Changed the water after a marimo was overdue by more than 150 days.</string>
     <string name="ach_tit_1">First Marimo</string>
     <string name="ach_tit_2">Dynamic Duo</string>
     <string name="ach_tit_3">Trio</string>
@@ -467,6 +469,7 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="ach_tit_51">Interior Touch</string>
     <string name="ach_tit_52">Decorator</string>
     <string name="ach_tit_53">Interior Designer</string>
+    <string name="ach_tit_54">Welcome Back</string>
     <string name="ach_type_marimo">marimo</string>
     <string name="ach_type_marimos">marimos</string>
     <string name="ach_type_waterchange">water change</string>
@@ -545,6 +548,7 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="ach_des_51">Add at least one decoration (pebble, rock, crystal, etc.) to any marimo\'s pot via the Add or Edit form.</string>
     <string name="ach_des_52">Add at least one decoration to 3 different marimos in your collection.</string>
     <string name="ach_des_53">Add decorations to your marimos until the total count across your entire collection reaches 10.</string>
+    <string name="ach_des_54">Let a marimo\'s water change go overdue by more than 150 days, then change its water. The achievement unlocks as soon as that water change is logged.</string>
 
     <string-array name="marimo_frequencies">
         <item>Every 7 days (Weekly)</item>
@@ -973,4 +977,25 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="next_change_in">Next change in</string>
     <string name="error">Error</string>
     <string name="day_format">d</string>
+    <string name="recovery_channel_name">Gentle Recovery Reminders</string>
+    <string name="recovery_channel_description">Occasional gentle check-ins when a water change is long overdue</string>
+    <string name="recovery_title_gentle">It\'s been a while</string>
+    <string name="recovery_message_gentle_one">It\'s been a while—%1$s might appreciate some fresh water whenever you have a moment.</string>
+    <string name="recovery_message_gentle_many">It\'s been a while—these marimos might appreciate some fresh water whenever you have a moment:\n%1$s</string>
+    <string name="recovery_title_checkin">Gentle check-in</string>
+    <string name="recovery_message_checkin_one">Just a friendly check-in: %1$s hasn\'t had fresh water in a couple of months. Open the app when you\'re ready.</string>
+    <string name="recovery_message_checkin_many">Just a friendly check-in: these marimos haven\'t had fresh water in a couple of months:\n%1$s</string>
+    <string name="recovery_title_final">We\'ll pause reminders for now</string>
+    <string name="recovery_message_final_one">It\'s been a few months since %1$s last had fresh water. We\'ll pause reminders after this—log a water change whenever you\'re back.</string>
+    <string name="recovery_message_final_many">It\'s been a few months since these marimos last had fresh water. We\'ll pause reminders after this:\n%1$s</string>
+    <string name="widget_description">Quickly view your Marimo count and water change status</string>
+    <string name="widget_status_all_good">All up to date</string>
+    <string name="widget_status_empty">No marimos yet</string>
+    <string name="widget_status_overdue">%1$d overdue</string>
+    <string name="widget_status_due_today">%1$d due today</string>
+    <string name="widget_status_due_soon">%1$d due soon</string>
+    <string name="widget_accessibility_description">%1$d Marimos. %2$s</string>
+    <string name="widget_setup_title">Keep your Marimos in view</string>
+    <string name="widget_setup_message">Add the MarimoCare widget to your Home screen:\n\n1. Touch and hold an empty space on your Home screen.\n2. Tap Widgets.\n3. Find MarimoCare and drag its widget onto your screen.</string>
+    <string name="widget_setup_dismiss">Got it</string>
 </resources>

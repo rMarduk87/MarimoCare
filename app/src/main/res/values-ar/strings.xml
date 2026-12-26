@@ -410,6 +410,7 @@
     <string name="ach_desc_51">أضفت أول زينة لك إلى حوض الماريمو.</string>
     <string name="ach_desc_52">زيّنت 3 أحواض ماريمو مختلفة بالزينة.</string>
     <string name="ach_desc_53">أضفت 10 زينة أو أكثر عبر مجموعتك.</string>
+    <string name="ach_desc_54">تم تغيير الماء بعد تأخر الماريمو لأكثر من 150 يومًا.</string>
     <string name="ach_tit_1">أول ماريمو</string>
     <string name="ach_tit_2">ثنائي ديناميكي</string>
     <string name="ach_tit_3">ثلاثي</string>
@@ -463,6 +464,7 @@
     <string name="ach_tit_51">لمسة داخلية</string>
     <string name="ach_tit_52">مُزيّن</string>
     <string name="ach_tit_53">مصمم ديكور</string>
+    <string name="ach_tit_54">مرحبًا بعودتك</string>
     <string name="ach_type_marimo">ماريمو</string>
     <string name="ach_type_marimos">ماريمو</string>
     <string name="ach_type_waterchange">تغيير الماء</string>
@@ -542,6 +544,7 @@
     <string name="ach_des_51">أضف زينة واحدة على الأقل (حصاة، صخرة، كريستال، إلخ) إلى حوض أي ماريمو عبر نموذج الإضافة أو التعديل.</string>
     <string name="ach_des_52">أضف زينة واحدة على الأقل لـ 3 ماريمو مختلفة في مجموعتك.</string>
     <string name="ach_des_53">أضف الزينة إلى الماريمو الخاص بك حتى يصل العدد الإجمالي عبر مجموعتك بالكامل إلى 10.</string>
+    <string name="ach_des_54">اترك تغيير ماء الماريمو يتأخر لأكثر من 150 يومًا، ثم قم بتغيير مائه. يُفتح الإنجاز فور تسجيل تغيير الماء هذا.</string>
     <string name="_100">100%</string>
 
     <string-array name="marimo_frequencies">
@@ -843,4 +846,24 @@
     <string name="next_change_in">التغيير القادم خلال</string>
     <string name="error">خطأ</string>
     <string name="day_format">ي</string>
+    <string name="recovery_channel_name">تذكيرات لطيفة للاستئناف</string>
+    <string name="recovery_channel_description">تذكيرات لطيفة من حين لآخر عند تأخر تغيير الماء لفترة طويلة</string>
+    <string name="recovery_title_gentle">لقد مرّ وقت طويل</string>
+    <string name="recovery_message_gentle_one">لقد مرّ وقت طويل — قد يحتاج %1$s إلى بعض الماء العذب عندما يتاح لك وقت.</string>
+    <string name="recovery_message_gentle_many">لقد مرّ وقت طويل — قد تحتاج هذه الماريمو إلى بعض الماء العذب عندما يتاح لك وقت:\n%1$s</string>
+    <string name="recovery_title_checkin">تفقد لطيف</string>
+    <string name="recovery_message_checkin_one">مجرد تذكير ودي: لم يحصل %1$s على ماء عذب منذ شهرين تقريبًا. افتح التطبيق عندما تكون مستعدًا.</string>
+    <string name="recovery_message_checkin_many">مجرد تذكير ودي: لم تحصل هذه الماريمو على ماء عذب منذ شهرين تقريبًا:\n%1$s</string>
+    <string name="recovery_title_final">سنوقف التذكيرات مؤقتًا</string>
+    <string name="recovery_message_final_one">مرت بضعة أشهر منذ آخر تغيير ماء لـ %1$s. سنوقف التذكيرات بعد هذا التنبيه — سجّل تغيير الماء عندما تعود.</string>
+    <string name="recovery_message_final_many">مرت بضعة أشهر منذ آخر تغيير ماء لهذه الماريمو. سنوقف التذكيرات بعد هذا التنبيه:\n%1$s</string>
+    <string name="widget_description">عرض سريع لعدد الماريمو وحالة تغيير الماء</string>
+    <string name="widget_status_all_good">الكل محدّث</string>
+    <string name="widget_status_empty">لا توجد ماريمو بعد</string>
+    <string name="widget_status_overdue">%1$d متأخر</string>
+    <string name="widget_status_due_today">%1$d مستحق اليوم</string>
+    <string name="widget_status_due_soon">%1$d مستحق قريبًا</string>
+    <string name="widget_setup_title">أبقِ الماريمو أمامك</string>
+    <string name="widget_setup_message">أضف أداة MarimoCare إلى شاشتك الرئيسية:\n\n1. اضغط مطولًا على مساحة فارغة في الشاشة الرئيسية.\n2. اضغط على الأدوات.\n3. ابحث عن MarimoCare واسحب الأداة إلى الشاشة.</string>
+    <string name="widget_setup_dismiss">حسنًا</string>
 </resources>

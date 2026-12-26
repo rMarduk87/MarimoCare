@@ -412,6 +412,7 @@
     <string name="ach_desc_51">Deine erste Dekoration zum Topf eines Marimos hinzugefügt.</string>
     <string name="ach_desc_52">3 verschiedene Marimo-Töpfe mit Dekorationen geschmückt.</string>
     <string name="ach_desc_53">10 oder mehr Dekorationen in deiner gesamten Sammlung hinzugefügt.</string>
+    <string name="ach_desc_54">Wasser gewechselt, nachdem ein Marimo mehr als 150 Tage überfällig war.</string>
     <string name="ach_tit_1">Erstes Marimo</string>
     <string name="ach_tit_2">Dynamisches Duo</string>
     <string name="ach_tit_3">Trio</string>
@@ -465,6 +466,7 @@
     <string name="ach_tit_51">Inneneinrichtung</string>
     <string name="ach_tit_52">Dekorateur</string>
     <string name="ach_tit_53">Innenarchitekt</string>
+    <string name="ach_tit_54">Willkommen zurück</string>
 
     <string name="ach_type_marimo">Marimo</string>
     <string name="ach_type_marimos">Marimos</string>
@@ -545,6 +547,7 @@
     <string name="ach_des_51">Füge mindestens eine Dekoration (Kiesel, Stein, Kristall usw.) zum Topf eines Marimos über das Hinzufügen- oder Bearbeiten-Formular hinzu.</string>
     <string name="ach_des_52">Füge mindestens eine Dekoration zu 3 verschiedenen Marimos in deiner Sammlung hinzu.</string>
     <string name="ach_des_53">Füge Dekorationen zu deinen Marimos hinzu, bis die Gesamtzahl in deiner gesamten Sammlung 10 erreicht.</string>
+    <string name="ach_des_54">Lass den Wasserwechsel eines Marimos mehr als 150 Tage überfällig werden und wechsle dann das Wasser. Der Erfolg wird freigeschaltet, sobald dieser Wasserwechsel protokolliert wird.</string>
 
     <string-array name="marimo_frequencies">
         <item>Alle 7 Tage (wöchentlich)</item>
@@ -849,4 +852,24 @@
     <string name="next_change_in">Nächster Wechsel in</string>
     <string name="error">Fehler</string>
     <string name="day_format">t</string>
+    <string name="recovery_channel_name">Sanfte Erinnerungen</string>
+    <string name="recovery_channel_description">Gelegentliche sanfte Erinnerungen, wenn ein Wasserwechsel schon lange überfällig ist</string>
+    <string name="recovery_title_gentle">Es ist eine Weile her</string>
+    <string name="recovery_message_gentle_one">Es ist eine Weile her – %1$s würde sich über frisches Wasser freuen, sobald du einen Moment Zeit hast.</string>
+    <string name="recovery_message_gentle_many">Es ist eine Weile her – diese Marimos würden sich über frisches Wasser freuen, sobald du einen Moment Zeit hast:\n%1$s</string>
+    <string name="recovery_title_checkin">Kurzer Gruß</string>
+    <string name="recovery_message_checkin_one">Nur eine freundliche Erinnerung: %1$s hat seit ein paar Monaten kein frisches Wasser bekommen. Öffne die App, wenn du bereit bist.</string>
+    <string name="recovery_message_checkin_many">Nur eine freundliche Erinnerung: Diese Marimos haben seit ein paar Monaten kein frisches Wasser bekommen:\n%1$s</string>
+    <string name="recovery_title_final">Wir pausieren Erinnerungen vorerst</string>
+    <string name="recovery_message_final_one">Es ist einige Monate her, seit %1$s zuletzt frisches Wasser bekommen hat. Danach pausieren wir die Erinnerungen – trage einen Wechsel ein, wenn du wieder da bist.</string>
+    <string name="recovery_message_final_many">Es ist einige Monate her, seit diese Marimos zuletzt frisches Wasser bekommen haben. Danach pausieren wir die Erinnerungen:\n%1$s</string>
+    <string name="widget_description">Zeigt schnell die Anzahl deiner Marimos und ihren Wasserwechsel-Status an</string>
+    <string name="widget_status_all_good">Alles aktuell</string>
+    <string name="widget_status_empty">Noch keine Marimos</string>
+    <string name="widget_status_overdue">%1$d überfällig</string>
+    <string name="widget_status_due_today">%1$d heute fällig</string>
+    <string name="widget_status_due_soon">%1$d bald fällig</string>
+    <string name="widget_setup_title">Behalte deine Marimos im Blick</string>
+    <string name="widget_setup_message">Füge das MarimoCare-Widget deinem Startbildschirm hinzu:\n\n1. Halte einen freien Bereich auf dem Startbildschirm gedrückt.\n2. Tippe auf Widgets.\n3. Suche MarimoCare und ziehe das Widget auf deinen Bildschirm.</string>
+    <string name="widget_setup_dismiss">Verstanden</string>
 </resources>
