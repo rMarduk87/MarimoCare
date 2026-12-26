@@ -145,6 +145,10 @@ class MarimoWidgetProvider : AppWidgetProvider() {
         views.setTextColor(R.id.widgetTotalCount, resolvedColor)
         views.setTextViewText(R.id.widgetStatus, statusText)
         views.setTextColor(R.id.widgetStatus, resolvedColor)
+        views.setContentDescription(
+            R.id.widgetRoot,
+            context.getString(R.string.widget_accessibility_description, total, statusText)
+        )
 
         if (subtitleText != null) {
             views.setViewVisibility(R.id.widgetSubtitle, View.VISIBLE)

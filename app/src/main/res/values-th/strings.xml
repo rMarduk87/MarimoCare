@@ -867,4 +867,7 @@
     <string name="widget_status_overdue">เลยกำหนด %1$d รายการ</string>
     <string name="widget_status_due_today">ครบกำหนดวันนี้ %1$d</string>
     <string name="widget_status_due_soon">ใกล้ครบกำหนด %1$d</string>
+    <string name="widget_setup_title">ดูแลมาริโมะได้ทุกเมื่อ</string>
+    <string name="widget_setup_message">เพิ่มวิดเจ็ต MarimoCare ไปยังหน้าจอหลัก:\n\n1. แตะพื้นที่ว่างบนหน้าจอหลักค้างไว้\n2. แตะวิดเจ็ต\n3. ค้นหา MarimoCare แล้วลากวิดเจ็ตไปยังหน้าจอ</string>
+    <string name="widget_setup_dismiss">เข้าใจแล้ว</string>
 </resources>

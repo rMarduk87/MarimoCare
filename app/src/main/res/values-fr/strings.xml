@@ -864,4 +864,7 @@
     <string name="widget_status_overdue">%1$d en retard</string>
     <string name="widget_status_due_today">%1$d aujourd\'hui</string>
     <string name="widget_status_due_soon">%1$d bientôt</string>
+    <string name="widget_setup_title">Gardez vos marimos à portée de vue</string>
+    <string name="widget_setup_message">Ajoutez le widget MarimoCare à votre écran d’accueil :\n\n1. Appuyez de manière prolongée sur un espace vide de l’écran d’accueil.\n2. Appuyez sur Widgets.\n3. Recherchez MarimoCare et faites glisser le widget sur votre écran.</string>
+    <string name="widget_setup_dismiss">Compris</string>
 </resources>

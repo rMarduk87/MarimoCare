@@ -7,6 +7,7 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.map
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import rpt.tool.marimocare.MarimoCareApplication
 import rpt.tool.marimocare.utils.AppUtils
 import rpt.tool.marimocare.utils.data.appmodels.Achievement
 import rpt.tool.marimocare.utils.data.appmodels.AchievementComplex
@@ -20,6 +21,7 @@ import rpt.tool.marimocare.utils.data.database.enums.AchievementType
 import rpt.tool.marimocare.utils.data.database.enums.UnitType
 import rpt.tool.marimocare.utils.data.database.dao.MarimoDao
 import rpt.tool.marimocare.utils.managers.RepositoryManager
+import rpt.tool.marimocare.utils.widget.MarimoWidgetProvider
 import java.io.BufferedReader
 import java.io.InputStreamReader
 import kotlin.Int
@@ -32,6 +34,7 @@ class MarimoRepository(
 ) {
     suspend fun clearAll() {
         marimoDao.clear()
+        requestWidgetUpdate()
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
@@ -51,7 +54,9 @@ class MarimoRepository(
             marimoDao.insert(it.map())
         }
 
-        return marimoDao.getLastId()
+        val id = marimoDao.getLastId()
+        requestWidgetUpdate()
+        return id
     }
 
     suspend fun getMarimo(marimoCode: Int): Marimo? {
@@ -66,6 +71,7 @@ class MarimoRepository(
     ) {
         marimoDao.update(code,name, freq,
                 lastWater, notes,photo, registrationDate)
+        requestWidgetUpdate()
     }
 
     @RequiresApi(Build.VERSION_CODES.O)
@@ -83,6 +89,7 @@ class MarimoRepository(
 
     suspend fun updateWaterMarimo(lastChanged: String, code: Int) {
         marimoDao.updateWater(lastChanged, code)
+        requestWidgetUpdate()
     }
 
     suspend fun getAllSync(check: Boolean = false):List<Marimo> {
@@ -136,6 +143,11 @@ class MarimoRepository(
     suspend fun deleteMarimo(code: Int) {
         marimoDao.delete(code)
         RepositoryManager.potDecorationRepository.deleteDecorationsForMarimo(code)
+        requestWidgetUpdate()
+    }
+
+    private fun requestWidgetUpdate() {
+        MarimoWidgetProvider.requestUpdate(MarimoCareApplication.instance)
     }
 
     suspend fun addMarimoQR(marimoCode: Int, qrCodeToStore: String) {

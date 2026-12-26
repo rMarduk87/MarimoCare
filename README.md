@@ -4,6 +4,7 @@ Marimo Plant Care App
 Do you have a lot of Marimo plants and never know when to change the water or when the last time was?
 MarimoCare can help you with this.
 Keep track of your Marimo's water changes and you'll never forget when to change their water again.
+Add the Home Screen widget to see your Marimo count and water-change status at a glance.
 
 <img width="512" height="512" alt="play_store_512" src="https://github.com/user-attachments/assets/be0a0d1f-d000-4add-b537-dde87e7f924f" />
 

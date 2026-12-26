@@ -869,4 +869,7 @@
     <string name="widget_status_overdue">%1$d überfällig</string>
     <string name="widget_status_due_today">%1$d heute fällig</string>
     <string name="widget_status_due_soon">%1$d bald fällig</string>
+    <string name="widget_setup_title">Behalte deine Marimos im Blick</string>
+    <string name="widget_setup_message">Füge das MarimoCare-Widget deinem Startbildschirm hinzu:\n\n1. Halte einen freien Bereich auf dem Startbildschirm gedrückt.\n2. Tippe auf Widgets.\n3. Suche MarimoCare und ziehe das Widget auf deinen Bildschirm.</string>
+    <string name="widget_setup_dismiss">Verstanden</string>
 </resources>

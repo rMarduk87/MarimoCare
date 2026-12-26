@@ -869,4 +869,7 @@
     <string name="widget_status_overdue">%1$d개 지연됨</string>
     <string name="widget_status_due_today">%1$d개 오늘 예정</string>
     <string name="widget_status_due_soon">%1$d개 곧 예정</string>
+    <string name="widget_setup_title">마리모를 항상 눈에 담아 보세요</string>
+    <string name="widget_setup_message">MarimoCare 위젯을 홈 화면에 추가하세요.\n\n1. 홈 화면의 빈 공간을 길게 누르세요.\n2. 위젯을 탭하세요.\n3. MarimoCare를 찾아 위젯을 화면으로 드래그하세요.</string>
+    <string name="widget_setup_dismiss">확인</string>
 </resources>

@@ -863,4 +863,7 @@
     <string name="widget_status_overdue">%1$d متأخر</string>
     <string name="widget_status_due_today">%1$d مستحق اليوم</string>
     <string name="widget_status_due_soon">%1$d مستحق قريبًا</string>
+    <string name="widget_setup_title">أبقِ الماريمو أمامك</string>
+    <string name="widget_setup_message">أضف أداة MarimoCare إلى شاشتك الرئيسية:\n\n1. اضغط مطولًا على مساحة فارغة في الشاشة الرئيسية.\n2. اضغط على الأدوات.\n3. ابحث عن MarimoCare واسحب الأداة إلى الشاشة.</string>
+    <string name="widget_setup_dismiss">حسنًا</string>
 </resources>

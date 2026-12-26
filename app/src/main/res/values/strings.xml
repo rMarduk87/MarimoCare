@@ -994,4 +994,8 @@ Please note: the final date retrieved will be the same as the app release date, 
     <string name="widget_status_overdue">%1$d overdue</string>
     <string name="widget_status_due_today">%1$d due today</string>
     <string name="widget_status_due_soon">%1$d due soon</string>
+    <string name="widget_accessibility_description">%1$d Marimos. %2$s</string>
+    <string name="widget_setup_title">Keep your Marimos in view</string>
+    <string name="widget_setup_message">Add the MarimoCare widget to your Home screen:\n\n1. Touch and hold an empty space on your Home screen.\n2. Tap Widgets.\n3. Find MarimoCare and drag its widget onto your screen.</string>
+    <string name="widget_setup_dismiss">Got it</string>
 </resources>

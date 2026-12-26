@@ -418,6 +418,29 @@ class DashboardFragment: BaseFragment<FragmentDashboardBinding>(
             val current = alertPager.currentItem
             if (current < alertPagerAdapter.itemCount - 1) alertPager.setCurrentItem(current + 1, true)
         }
+
+        binding.root.post {
+            showWidgetSetupDialogIfNeeded()
+        }
+    }
+
+    private fun showWidgetSetupDialogIfNeeded() {
+        if (!SharedPreferencesManager.showWidgetDialog) return
+        SharedPreferencesManager.showWidgetDialog = false
+
+        val view = layoutInflater.inflate(R.layout.dialog_widget_setup, null)
+        val dialog = AlertDialog.Builder(requireContext())
+            .setView(view)
+            .create()
+
+        dialog.window?.setBackgroundDrawableResource(android.R.color.transparent)
+        view.findViewById<View>(R.id.btnWidgetDialogClose).setOnClickListener {
+            dialog.dismiss()
+        }
+        view.findViewById<View>(R.id.btnWidgetDialogGotIt).setOnClickListener {
+            dialog.dismiss()
+        }
+        dialog.show()
     }
 
     @RequiresApi(Build.VERSION_CODES.O)

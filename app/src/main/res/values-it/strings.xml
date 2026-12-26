@@ -869,4 +869,7 @@
     <string name="widget_status_overdue">%1$d in ritardo</string>
     <string name="widget_status_due_today">%1$d da cambiare oggi</string>
     <string name="widget_status_due_soon">%1$d in scadenza</string>
+    <string name="widget_setup_title">Tieni i tuoi marimo sempre in vista</string>
+    <string name="widget_setup_message">Aggiungi il widget MarimoCare alla schermata Home:\n\n1. Tieni premuto uno spazio vuoto nella schermata Home.\n2. Tocca Widget.\n3. Cerca MarimoCare e trascina il widget sulla schermata.</string>
+    <string name="widget_setup_dismiss">Capito</string>
 </resources>

@@ -43,7 +43,6 @@ import com.github.chrisbanes.photoview.PhotoView
 import com.skydoves.balloon.BalloonAlign
 import com.skydoves.balloon.balloon
 import kotlinx.coroutines.Dispatchers
-import rpt.tool.marimocare.utils.widget.MarimoWidgetProvider
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import rpt.com.base.BaseFragment
@@ -383,7 +382,6 @@ class AddOrEditMarimoFragment :
                 )
                 RepositoryManager.potDecorationRepository.saveDecorations(marimo.code, decorationList)
 
-                MarimoWidgetProvider.requestUpdate(context)
                 AchievementManager.recalculateAll(true, context = context)
 
                 withContext(Dispatchers.Main) {
@@ -426,7 +424,6 @@ class AddOrEditMarimoFragment :
                             lastWater))
                 }
 
-                MarimoWidgetProvider.requestUpdate(context)
                 AchievementManager.recalculateAll(true, context = context)
 
                 withContext(Dispatchers.Main) {

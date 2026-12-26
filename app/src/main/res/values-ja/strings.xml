@@ -869,4 +869,7 @@
     <string name="widget_status_overdue">%1$d件 期限切れ</string>
     <string name="widget_status_due_today">%1$d件 今日が期限</string>
     <string name="widget_status_due_soon">%1$d件 まもなく期限</string>
+    <string name="widget_setup_title">マリモをいつも見える場所に</string>
+    <string name="widget_setup_message">MarimoCare のウィジェットをホーム画面に追加しましょう。\n\n1. ホーム画面の何もない場所を長押しします。\n2. ウィジェットをタップします。\n3. MarimoCare を探し、ウィジェットをホーム画面にドラッグします。</string>
+    <string name="widget_setup_dismiss">OK</string>
 </resources>

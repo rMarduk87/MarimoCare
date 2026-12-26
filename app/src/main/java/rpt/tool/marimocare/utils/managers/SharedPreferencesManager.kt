@@ -145,4 +145,8 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getBoolean(AppUtils.SHOW_BULK_SELECTION_BALLOON, true)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.SHOW_BULK_SELECTION_BALLOON, value) }
 
+    var showWidgetDialog: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.SHOW_WIDGET_DIALOG, true)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.SHOW_WIDGET_DIALOG, value) }
+
 }

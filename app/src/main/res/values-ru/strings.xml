@@ -864,4 +864,7 @@
     <string name="widget_status_overdue">%1$d просрочено</string>
     <string name="widget_status_due_today">%1$d сегодня</string>
     <string name="widget_status_due_soon">%1$d скоро</string>
+    <string name="widget_setup_title">Ваши маримо всегда на виду</string>
+    <string name="widget_setup_message">Добавьте виджет MarimoCare на главный экран:\n\n1. Нажмите и удерживайте пустое место на главном экране.\n2. Выберите «Виджеты».\n3. Найдите MarimoCare и перетащите виджет на экран.</string>
+    <string name="widget_setup_dismiss">Понятно</string>
 </resources>
